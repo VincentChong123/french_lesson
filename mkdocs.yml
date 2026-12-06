@@ -1,0 +1,50 @@
+site_name: French Lessons
+site_url: https://vincentchong123.github.io/french_lesson/
+repo_url: https://github.com/VincentChong123/french_lesson
+repo_name: VincentChong123/french_lesson
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - attr_list
+  - tables
+  - admonition
+
+extra_javascript:
+  - javascripts/french-tts.js
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Vocabulary:
+      - Alphabets (A–Z): vocabulary/alphabets.md
+      - Numbers (0–99): vocabulary/numbers.md
+      - Dates & Time: vocabulary/dates.md
+      - Questions (What, When, Who): vocabulary/questions.md
+      - Greetings: vocabulary/greetings.md
+      - Conversations: vocabulary/conversations.md
+  - Grammar:
+      - Phonics & Accents: grammar/phonics.md
+      - Pronunciation Guide: grammar/pronunciation.md

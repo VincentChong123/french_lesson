@@ -1,0 +1,9 @@
+[project]
+name = "french-lesson"
+version = "0.1.0"
+description = "French learning notes and vocabulary published with MkDocs"
+readme = "docs/index.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "mkdocs-material>=9.5",
+]

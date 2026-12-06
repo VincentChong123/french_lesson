@@ -13,4 +13,5 @@ Welcome to your French study notes and vocabulary reference.
 - [Phonics & Accents](grammar/phonics.md) — French accents, vowel/consonant combinations, nasal vowels, and liaison rules with clickable examples.
 - [Greetings](vocabulary/greetings.md) — Essential everyday greetings.
 - [Conversations](vocabulary/conversations.md) — Full starter dialogue combining greetings, name, profession, and phone number.
+- [Preferences](vocabulary/preferences.md) — Expressing likes and dislikes (`J'adore`, `J'aime`, `Je n'aime pas`) with clickable pronunciation and contrast sentences.
 - [Pronunciation Guide](grammar/pronunciation.md) — Quick pronunciation overview.

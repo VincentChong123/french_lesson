@@ -32,6 +32,7 @@ markdown_extensions:
 
 extra_javascript:
   - javascripts/french-tts.js
+  - javascripts/collapsible-headings.js
 
 extra_css:
   - stylesheets/extra.css
@@ -42,9 +43,13 @@ nav:
       - Alphabets (A–Z): vocabulary/alphabets.md
       - Numbers (0–99): vocabulary/numbers.md
       - Dates & Time: vocabulary/dates.md
+      - Dates & Time (Unified): vocabulary/dates2.md
       - Questions (What, When, Who): vocabulary/questions.md
       - Greetings: vocabulary/greetings.md
       - Conversations: vocabulary/conversations.md
+      - Professions: vocabulary/professions.md
+      - Preferences: vocabulary/preferences.md
   - Grammar:
+      - Articles & Pronouns (Le, La, Tu, Ton, Votre): grammar/articles-and-pronouns.md
       - Phonics & Accents: grammar/phonics.md
       - Pronunciation Guide: grammar/pronunciation.md

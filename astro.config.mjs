@@ -4,7 +4,7 @@ import preact from '@astrojs/preact';
 import cloudflare from '@astrojs/cloudflare';
 
 export default defineConfig({
-  site: 'https://french-lesson.vincentchong.dev',
+  site: process.env.ASTRO_SITE || 'https://french.vincentchong.dev',
   base: process.env.ASTRO_BASE || '/',
   output: 'static',
   server: {

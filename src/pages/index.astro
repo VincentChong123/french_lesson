@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import LessonLayout from '../layouts/LessonLayout.astro';
+
+export const prerender = true;
+
+const lessons = await getCollection('lessons');
+const sorted = [...lessons].sort((a, b) => a.data.order - b.data.order);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<LessonLayout title="French Lessons">
+  <p>
+    Welcome to your French study notes, interactive flashcards, and auto-generated Anki decks.
+  </p>
+
+  <blockquote>
+    <strong>Tip:</strong> Every lesson below includes an interactive flashcard deck with French
+    pronunciation (<code>🔊</code>), local + Cloudflare D1 progress tracking, and a one-click{' '}
+    <strong>Anki CSV</strong> export.
+  </blockquote>
+
+  <h2>All Lessons</h2>
+  <ul>
+    {sorted.map((lesson) => (
+      <li>
+        <a href={`${base}/${lesson.id}`}>{lesson.data.title}</a>
+        {' — '}
+        <a href={`${base}/anki/${lesson.id}.csv`} download>Anki CSV</a>
+      </li>
+    ))}
+  </ul>
+</LessonLayout>

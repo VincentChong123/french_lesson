@@ -1,0 +1,79 @@
+.fr-collapsible-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0.75rem 0 0.5rem;
+}
+
+.fr-collapsible-toolbar__btn {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.fr-collapsible-toolbar__btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+details.fr-collapsible {
+  margin: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+details.fr-collapsible--h3,
+details.fr-collapsible--h4 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin: 0.5rem 0;
+}
+
+summary.fr-collapsible__summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  list-style: none;
+  padding: 0.25rem 0.4rem;
+  margin: 0 -0.4rem;
+  border-radius: 0.25rem;
+}
+
+summary.fr-collapsible__summary::-webkit-details-marker {
+  display: none;
+}
+
+summary.fr-collapsible__summary:hover {
+  background-color: var(--surface-alt);
+}
+
+summary.fr-collapsible__summary::before {
+  content: '';
+  flex-shrink: 0;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid var(--text-muted);
+  border-bottom: 2px solid var(--text-muted);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+  margin-left: 0.15rem;
+}
+
+details.fr-collapsible[open] > summary.fr-collapsible__summary::before {
+  transform: rotate(45deg);
+}
+
+summary.fr-collapsible__summary > h2,
+summary.fr-collapsible__summary > h3,
+summary.fr-collapsible__summary > h4 {
+  margin: 0;
+}
+
+.fr-collapsible__body {
+  padding-top: 0.4rem;
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "french-lesson",
+  "main": "./dist/_worker.js/index.js",
+  "compatibility_date": "2026-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // Uncomment after creating your D1 database with `npx wrangler d1 create french_lesson_db`:
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "french_lesson_db",
+  //     "database_id": "<YOUR_D1_DATABASE_ID>"
+  //   }
+  // ]
+}

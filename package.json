@@ -1,0 +1,26 @@
+{
+  "name": "french-lesson",
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --experimental-strip-types --test tests/extractCards.test.ts"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^12.6.1",
+    "@astrojs/mdx": "^4.2.5",
+    "@astrojs/preact": "^4.1.0",
+    "astro": "^5.13.0",
+    "preact": "^10.26.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.14.0"
+  }
+}

@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { getCollection, render } from 'astro:content';
+import LessonLayout from '../layouts/LessonLayout.astro';
+import { extractCardsFromMarkdown } from '../lib/extractCards';
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+  const lessons = await getCollection('lessons');
+  return lessons.map((lesson) => ({
+    params: { slug: lesson.id },
+    props: { lesson },
+  }));
+}
+
+interface Props {
+  lesson: CollectionEntry<'lessons'>;
+}
+
+const { lesson } = Astro.props;
+const { Content } = await render(lesson);
+const cards = extractCardsFromMarkdown(lesson.body ?? '');
+---
+
+<LessonLayout title={lesson.data.title} lessonId={lesson.id} cards={cards}>
+  <Content />
+</LessonLayout>

@@ -1,0 +1,132 @@
+---
+import '../styles/global.css';
+import '../styles/french-tts.css';
+import '../styles/collapsible.css';
+import '../styles/flashcard.css';
+import { getCollection } from 'astro:content';
+import FlashcardDeck from '../islands/FlashcardDeck';
+import type { Flashcard } from '../lib/extractCards';
+
+interface Props {
+  title: string;
+  lessonId?: string;
+  cards?: Flashcard[];
+}
+
+const { title, lessonId = '', cards = [] } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const allLessons = await getCollection('lessons');
+const sorted = [...allLessons].sort((a, b) => a.data.order - b.data.order);
+const vocab = sorted.filter((l) => l.data.category === 'vocabulary');
+const grammar = sorted.filter((l) => l.data.category === 'grammar');
+
+const csvHref = lessonId ? `${base}/anki/${lessonId}.csv` : null;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} — French Lessons</title>
+    <script is:inline>
+      (() => {
+        const saved = localStorage.getItem('french_lesson_theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="layout-shell">
+      <aside class="sidebar">
+        <div class="sidebar__brand">
+          <a href={`${base}/`} class="sidebar__title">🇫🇷 French Lessons</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            🌓
+          </button>
+        </div>
+
+        <nav aria-label="Lesson navigation">
+          <div class="nav-group">
+            <p class="nav-group__label">Vocabulary</p>
+            <ul class="nav-list">
+              {vocab.map((item) => (
+                <li>
+                  <a
+                    href={`${base}/${item.id}`}
+                    class:list={['nav-link', { 'is-active': item.id === lessonId }]}
+                  >
+                    {item.data.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="nav-group" style="margin-top: 1rem;">
+            <p class="nav-group__label">Grammar</p>
+            <ul class="nav-list">
+              {grammar.map((item) => (
+                <li>
+                  <a
+                    href={`${base}/${item.id}`}
+                    class:list={['nav-link', { 'is-active': item.id === lessonId }]}
+                  >
+                    {item.data.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="lesson-header">
+          <h1 style="margin: 0;">{title}</h1>
+          <div class="lesson-actions">
+            {csvHref && cards.length > 0 && (
+              <a href={csvHref} download class="btn btn--primary">
+                ⬇ Download Anki CSV ({cards.length})
+              </a>
+            )}
+          </div>
+        </header>
+
+        {cards.length > 0 && (
+          <FlashcardDeck client:load cards={cards} lessonId={lessonId} />
+        )}
+
+        <article class="lesson-body">
+          <slot />
+        </article>
+      </main>
+    </div>
+
+    <script>
+      import { initLessonEnhancements } from '../islands/LessonEnhancements';
+
+      const initPage = () => {
+        initLessonEnhancements();
+
+        const toggle = document.getElementById('theme-toggle');
+        if (toggle && toggle.dataset.bound !== 'true') {
+          toggle.dataset.bound = 'true';
+          toggle.addEventListener('click', () => {
+            const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+            document.documentElement.dataset.theme = next;
+            localStorage.setItem('french_lesson_theme', next);
+          });
+        }
+      };
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initPage);
+      } else {
+        initPage();
+      }
+    </script>
+  </body>
+</html>

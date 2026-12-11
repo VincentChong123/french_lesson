@@ -36,6 +36,7 @@ export default function FlashcardDeck({ cards, lessonId }: Props) {
   const [onlyLearning, setOnlyLearning] = useState(false);
   const [progress, setProgress] = useState<Record<string, CardStatus>>({});
   const [userId, setUserId] = useState('');
+  const [signedInEmail, setSignedInEmail] = useState<string | null>(null);
   const [syncStatus, setSyncStatus] = useState<'local' | 'synced' | 'offline'>('local');
 
   useEffect(() => {
@@ -46,23 +47,35 @@ export default function FlashcardDeck({ cards, lessonId }: Props) {
     const savedUser = localStorage.getItem(USER_KEY) ?? '';
     setUserId(savedUser);
 
-    if (savedUser) {
-      fetch(`/api/progress?userId=${encodeURIComponent(savedUser)}&lessonId=${encodeURIComponent(lessonId)}`)
-        .then((res) => (res.ok ? res.json() : null))
-        .then((data: { progress?: Record<string, CardStatus>; synced?: boolean } | null) => {
-          if (data?.progress && Object.keys(data.progress).length > 0) {
-            setProgress((prev) => {
-              const merged = { ...prev, ...data.progress };
-              const nextAll = loadLocalProgress();
-              nextAll[lessonId] = merged;
-              saveLocalProgress(nextAll);
-              return merged;
-            });
-          }
-          if (data?.synced) setSyncStatus('synced');
-        })
-        .catch(() => setSyncStatus('offline'));
-    }
+    fetch('/api/auth/me', { credentials: 'same-origin' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((authData: { user?: { email?: string } | null } | null) => {
+        const email = authData?.user?.email ?? null;
+        setSignedInEmail(email);
+
+        if (!email && !savedUser) return null;
+        const query = email
+          ? `lessonId=${encodeURIComponent(lessonId)}`
+          : `userId=${encodeURIComponent(savedUser)}&lessonId=${encodeURIComponent(lessonId)}`;
+
+        return fetch(`/api/progress?${query}`, { credentials: 'same-origin' })
+          .then((res) => (res.ok ? res.json() : null))
+          .then((data: { progress?: Record<string, CardStatus>; synced?: boolean } | null) => {
+            if (data?.progress && Object.keys(data.progress).length > 0) {
+              setProgress((prev) => {
+                const merged = { ...prev, ...data.progress };
+                const nextAll = loadLocalProgress();
+                nextAll[lessonId] = merged;
+                saveLocalProgress(nextAll);
+                return merged;
+              });
+            }
+            if (data?.synced) setSyncStatus('synced');
+          });
+      })
+      .catch(() => {
+        if (savedUser) setSyncStatus('offline');
+      });
   }, [lessonId]);
 
   const visibleIndices = useMemo(() => {
@@ -94,12 +107,13 @@ export default function FlashcardDeck({ cards, lessonId }: Props) {
     all[lessonId] = nextLesson;
     saveLocalProgress(all);
 
-    if (userId.trim()) {
+    if (signedInEmail || userId.trim()) {
       fetch('/api/progress', {
         method: 'POST',
+        credentials: 'same-origin',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          userId: userId.trim(),
+          userId: userId.trim() || undefined,
           lessonId,
           cardKey: currentCard.id,
           status,
@@ -262,16 +276,20 @@ export default function FlashcardDeck({ cards, lessonId }: Props) {
           {syncStatus === 'synced' ? ' & synced to Cloudflare D1' : ''}
           {syncStatus === 'offline' ? ' (sync offline)' : ''}
         </span>
-        <label>
-          Sync ID:{' '}
-          <input
-            type="text"
-            class="fc-sync__input"
-            placeholder="optional username"
-            value={userId}
-            onInput={(e) => handleUserIdChange((e.target as HTMLInputElement).value)}
-          />
-        </label>
+        {signedInEmail ? (
+          <span>Signed in as {signedInEmail}</span>
+        ) : (
+          <label>
+            Sync ID:{' '}
+            <input
+              type="text"
+              class="fc-sync__input"
+              placeholder="optional username"
+              value={userId}
+              onInput={(e) => handleUserIdChange((e.target as HTMLInputElement).value)}
+            />
+          </label>
+        )}
       </div>
     </section>
   );

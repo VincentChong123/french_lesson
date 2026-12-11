@@ -18,7 +18,7 @@ export default defineConfig({
   adapter: cloudflare({
     imageService: 'compile',
     platformProxy: {
-      enabled: false,
+      enabled: true,
     },
   }),
   integrations: [mdx(), preact()],

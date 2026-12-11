@@ -456,3 +456,23 @@ a:hover {
   border-radius: 0.35rem;
   transition: background-color 0.4s ease;
 }
+
+.auth-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+}
+
+.auth-avatar {
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.auth-name {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-muted);
+}

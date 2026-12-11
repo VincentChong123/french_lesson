@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { getSessionUser } from '../../lib/auth';
 
 export const prerender = false;
 
@@ -17,8 +18,9 @@ function getDb(locals: App.Locals): D1Database | null {
   return runtime?.env?.DB ?? null;
 }
 
-export const GET: APIRoute = async ({ url, locals }) => {
-  const userId = url.searchParams.get('userId')?.trim();
+export const GET: APIRoute = async ({ request, url, locals }) => {
+  const sessionUser = await getSessionUser(request, locals);
+  const userId = sessionUser ? `google:${sessionUser.sub}` : url.searchParams.get('userId')?.trim();
   const lessonId = url.searchParams.get('lessonId')?.trim();
 
   if (!userId || !lessonId) {
@@ -53,6 +55,7 @@ export const GET: APIRoute = async ({ url, locals }) => {
 };
 
 export const POST: APIRoute = async ({ request, locals }) => {
+  const sessionUser = await getSessionUser(request, locals);
   const body = (await request.json().catch(() => null)) as {
     userId?: string;
     lessonId?: string;
@@ -60,8 +63,10 @@ export const POST: APIRoute = async ({ request, locals }) => {
     status?: 'learning' | 'mastered';
   } | null;
 
+  const effectiveUserId = sessionUser ? `google:${sessionUser.sub}` : body?.userId?.trim();
+
   if (
-    !body?.userId ||
+    !effectiveUserId ||
     !body?.lessonId ||
     !body?.cardKey ||
     (body.status !== 'learning' && body.status !== 'mastered')
@@ -87,7 +92,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
        ON CONFLICT(user_id, lesson_id, card_key)
        DO UPDATE SET status = excluded.status, updated_at = excluded.updated_at`
     )
-    .bind(body.userId, body.lessonId, body.cardKey, body.status, Date.now())
+    .bind(effectiveUserId, body.lessonId, body.cardKey, body.status, Date.now())
     .run();
 
   return new Response(JSON.stringify({ ok: true, synced: true }), {

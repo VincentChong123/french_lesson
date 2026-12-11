@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Phonics &amp; Accents — French Lessons</title><script>
+      (() => {
+        const saved = localStorage.getItem('french_lesson_theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+
+        const collapsed = localStorage.getItem('french_lesson_sidebar_collapsed') === 'true';
+        document.documentElement.dataset.sidebarCollapsed = collapsed ? 'true' : 'false';
+      })();
+    </script><link rel="stylesheet" href="/french_lesson/_astro/_slug_.Bdc5nPOK.css"></head> <body> <div class="layout-shell"> <aside class="sidebar" id="lesson-sidebar"> <div class="sidebar__brand"> <a href="/french_lesson/" class="sidebar__title">🇫🇷 French Lessons</a> <div class="sidebar__actions"> <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+🌓
+</button> <button type="button" class="icon-btn" id="sidebar-collapse" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m16 15-3-3 3-3"></path> </svg> </button> </div> </div> <div class="sidebar-search"> <svg class="sidebar-search__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="sidebar-search" class="sidebar-search__input" placeholder="Filter lessons..." aria-label="Filter sidebar lessons"> <button type="button" id="sidebar-search-clear" class="sidebar-search__clear" aria-label="Clear sidebar filter" hidden>
+×
+</button> </div> <nav aria-label="Lesson navigation"> <div class="nav-group"> <p class="nav-group__label">Vocabulary</p> <ul class="nav-list"> <li> <a href="/french_lesson/vocabulary/alphabets" class="nav-link"> Alphabets (A–Z) </a> </li><li> <a href="/french_lesson/vocabulary/numbers" class="nav-link"> Numbers (0–99) </a> </li><li> <a href="/french_lesson/vocabulary/dates" class="nav-link"> Dates &amp; Time </a> </li><li> <a href="/french_lesson/vocabulary/dates2" class="nav-link"> Dates &amp; Time (Unified) </a> </li><li> <a href="/french_lesson/vocabulary/questions" class="nav-link"> Questions (What, When, Who) </a> </li><li> <a href="/french_lesson/vocabulary/greetings" class="nav-link"> Greetings </a> </li><li> <a href="/french_lesson/vocabulary/conversations" class="nav-link"> Conversations </a> </li><li> <a href="/french_lesson/vocabulary/professions" class="nav-link"> Professions </a> </li><li> <a href="/french_lesson/vocabulary/preferences" class="nav-link"> Preferences </a> </li> </ul> </div> <div class="nav-group" style="margin-top: 1rem;"> <p class="nav-group__label">Grammar</p> <ul class="nav-list"> <li> <a href="/french_lesson/grammar/articles-and-pronouns" class="nav-link"> Articles &amp; Pronouns </a> </li><li> <a href="/french_lesson/grammar/phonics" class="nav-link is-active"> Phonics &amp; Accents </a> </li><li> <a href="/french_lesson/grammar/pronunciation" class="nav-link"> Pronunciation Guide </a> </li> </ul> </div> <p id="sidebar-search-empty" class="sidebar-search__empty" hidden>
+No matching lessons
+</p> </nav> </aside> <main class="main-content"> <header class="lesson-header"> <div class="lesson-header__left"> <button type="button" class="btn icon-btn sidebar-expand-btn" id="sidebar-expand" aria-label="Expand sidebar" aria-expanded="false" title="Expand sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m14 9 3 3-3 3"></path> </svg> </button> <h1 style="margin: 0;">Phonics &amp; Accents</h1> </div> <div class="lesson-actions"> <button type="button" class="btn site-search-btn" id="site-search-open" aria-label="Search site and page" title="Search lessons and this page (Ctrl+K)"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <span>Search</span> <kbd class="search-kbd">⌘K</kbd> </button> <a href="/french_lesson/anki/grammar/phonics.csv" download class="btn btn--primary">
+⬇ Download Anki CSV (20)
+</a> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="Z1vRut4" component-url="/french_lesson/_astro/AuthButton.CdZiAUaK.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;baseUrl&quot;:[0,&quot;/french_lesson&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;AuthButton&quot;,&quot;value&quot;:true}"></astro-island> </div> </header> <astro-island uid="1LBs5t" component-url="/french_lesson/_astro/FlashcardDeck.RQKT61bq.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;cards&quot;:[1,[[0,{&quot;id&quot;:[0,&quot;cafe-0&quot;],&quot;french&quot;:[0,&quot;café&quot;],&quot;phonics&quot;:[0,&quot;/ka.fe/ (kah-fay)&quot;],&quot;meaning&quot;:[0,&quot;coffee&quot;],&quot;extra&quot;:[0,&quot;Crisp \&quot;ay\&quot; (/e/), like say&quot;]}],[0,{&quot;id&quot;:[0,&quot;pere-1&quot;],&quot;french&quot;:[0,&quot;père&quot;],&quot;phonics&quot;:[0,&quot;/pɛʁ/ (pehr)&quot;],&quot;meaning&quot;:[0,&quot;father&quot;],&quot;extra&quot;:[0,&quot;Open \&quot;eh\&quot; (/ɛ/), like bed&quot;]}],[0,{&quot;id&quot;:[0,&quot;foret-2&quot;],&quot;french&quot;:[0,&quot;forêt&quot;],&quot;phonics&quot;:[0,&quot;/fɔ.ʁɛ/ (foh-reh)&quot;],&quot;meaning&quot;:[0,&quot;forest&quot;],&quot;extra&quot;:[0,&quot;Open \&quot;eh\&quot; (/ɛ/), often marks a historic s&quot;]}],[0,{&quot;id&quot;:[0,&quot;la-3&quot;],&quot;french&quot;:[0,&quot;là&quot;],&quot;phonics&quot;:[0,&quot;/la/ (lah)&quot;],&quot;meaning&quot;:[0,&quot;there&quot;],&quot;extra&quot;:[0,&quot;Does not change sound; distinguishes words (à vs a)&quot;]}],[0,{&quot;id&quot;:[0,&quot;garcon-4&quot;],&quot;french&quot;:[0,&quot;garçon&quot;],&quot;phonics&quot;:[0,&quot;/ɡaʁ.sɔ̃/ (gar-sohn)&quot;],&quot;meaning&quot;:[0,&quot;boy&quot;],&quot;extra&quot;:[0,&quot;Makes c sound like \&quot;s\&quot; (/s/) before a, o, u&quot;]}],[0,{&quot;id&quot;:[0,&quot;noel-5&quot;],&quot;french&quot;:[0,&quot;Noël&quot;],&quot;phonics&quot;:[0,&quot;/nɔ.ɛl/ (noh-el)&quot;],&quot;meaning&quot;:[0,&quot;Christmas&quot;],&quot;extra&quot;:[0,&quot;Pronounce the second vowel separately&quot;]}],[0,{&quot;id&quot;:[0,&quot;nous-6&quot;],&quot;french&quot;:[0,&quot;nous&quot;],&quot;phonics&quot;:[0,&quot;/u/&quot;],&quot;meaning&quot;:[0,&quot;we&quot;]}],[0,{&quot;id&quot;:[0,&quot;moi-7&quot;],&quot;french&quot;:[0,&quot;moi&quot;],&quot;phonics&quot;:[0,&quot;/wa/&quot;],&quot;meaning&quot;:[0,&quot;me&quot;]}],[0,{&quot;id&quot;:[0,&quot;eau-8&quot;],&quot;french&quot;:[0,&quot;eau&quot;],&quot;phonics&quot;:[0,&quot;/o/&quot;],&quot;meaning&quot;:[0,&quot;water&quot;]}],[0,{&quot;id&quot;:[0,&quot;maison-9&quot;],&quot;french&quot;:[0,&quot;maison&quot;],&quot;phonics&quot;:[0,&quot;/ɛ/&quot;],&quot;meaning&quot;:[0,&quot;house&quot;]}],[0,{&quot;id&quot;:[0,&quot;fleur-10&quot;],&quot;french&quot;:[0,&quot;fleur&quot;],&quot;phonics&quot;:[0,&quot;/ø/ or /œ/&quot;],&quot;meaning&quot;:[0,&quot;flower&quot;]}],[0,{&quot;id&quot;:[0,&quot;chocolat-11&quot;],&quot;french&quot;:[0,&quot;chocolat&quot;],&quot;phonics&quot;:[0,&quot;/ʃ/&quot;],&quot;meaning&quot;:[0,&quot;chocolate&quot;]}],[0,{&quot;id&quot;:[0,&quot;qui-12&quot;],&quot;french&quot;:[0,&quot;qui&quot;],&quot;phonics&quot;:[0,&quot;/k/&quot;],&quot;meaning&quot;:[0,&quot;who&quot;]}],[0,{&quot;id&quot;:[0,&quot;montagne-13&quot;],&quot;french&quot;:[0,&quot;montagne&quot;],&quot;phonics&quot;:[0,&quot;/ɲ/&quot;],&quot;meaning&quot;:[0,&quot;mountain&quot;]}],[0,{&quot;id&quot;:[0,&quot;je-14&quot;],&quot;french&quot;:[0,&quot;je&quot;],&quot;phonics&quot;:[0,&quot;/ʒ/&quot;],&quot;meaning&quot;:[0,&quot;I&quot;]}],[0,{&quot;id&quot;:[0,&quot;rue-15&quot;],&quot;french&quot;:[0,&quot;rue&quot;],&quot;phonics&quot;:[0,&quot;/ʁ/&quot;],&quot;meaning&quot;:[0,&quot;street&quot;]}],[0,{&quot;id&quot;:[0,&quot;enfant-16&quot;],&quot;french&quot;:[0,&quot;enfant&quot;],&quot;phonics&quot;:[0,&quot;/ɑ̃/&quot;],&quot;meaning&quot;:[0,&quot;child&quot;]}],[0,{&quot;id&quot;:[0,&quot;matin-17&quot;],&quot;french&quot;:[0,&quot;matin&quot;],&quot;phonics&quot;:[0,&quot;/ɛ̃/&quot;],&quot;meaning&quot;:[0,&quot;morning&quot;]}],[0,{&quot;id&quot;:[0,&quot;bon-18&quot;],&quot;french&quot;:[0,&quot;bon&quot;],&quot;phonics&quot;:[0,&quot;/ɔ̃/&quot;],&quot;meaning&quot;:[0,&quot;good&quot;]}],[0,{&quot;id&quot;:[0,&quot;lundi-19&quot;],&quot;french&quot;:[0,&quot;lundi&quot;],&quot;phonics&quot;:[0,&quot;/œ̃/&quot;],&quot;meaning&quot;:[0,&quot;Monday&quot;]}]]],&quot;lessonId&quot;:[0,&quot;grammar/phonics&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;FlashcardDeck&quot;,&quot;value&quot;:true}" await-children><section class="fc-deck" aria-label="Interactive Flashcards"><div class="fc-deck__top"><strong>Flashcards (1 / 20)</strong><div class="fc-deck__stats"><span>Mastered: 0 / 20 (0%)</span><button type="button" class="btn">Filter: Unmastered</button><button type="button" class="btn">Shuffle</button></div></div><div class="fc-progress" aria-label="Mastery 0%"><div class="fc-progress__bar" style="width:0%;"></div></div><div class="fc-card" role="button" tabindex="0"><div class="fc-card__french"><span>café</span><button type="button" class="fc-card__tts" title="Listen: café" aria-label="Pronounce café in French">🔊</button></div><div class="fc-card__hint">Click card (or press Space) to reveal phonics &amp; meaning</div></div><div class="fc-controls"><div class="fc-controls__group"><button type="button" class="btn">← Prev</button><button type="button" class="btn">Next →</button></div><div class="fc-controls__group"><button type="button" class="btn fc-btn-learning">Still Learning</button><button type="button" class="btn fc-btn-mastered">✓ Mastered</button></div></div><div class="fc-sync"><span>Progress: saved locally</span><label>Sync ID: <input type="text" class="fc-sync__input" placeholder="optional username" value/></label></div></section><!--astro:end--></astro-island> <article class="lesson-body">  <p>Click <code>🔊</code> next to any French word to hear its pronunciation.</p>
+<h2 id="1-french-accents--special-letters">1. French Accents &#x26; Special Letters</h2>
+<table>
+<thead>
+<tr>
+<th align="center">Mark</th>
+<th align="left">Name</th>
+<th align="left">Sound / Effect</th>
+<th align="left">French</th>
+<th align="left">Word Phonics</th>
+<th align="left">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><code>é</code></td>
+<td align="left">Accent aigu</td>
+<td align="left">Crisp <strong>“ay”</strong> (<code>/e/</code>), like <em>say</em></td>
+<td align="left">café</td>
+<td align="left"><code>/ka.fe/</code> (kah-fay)</td>
+<td align="left">coffee</td>
+</tr>
+<tr>
+<td align="center"><code>è</code></td>
+<td align="left">Accent grave</td>
+<td align="left">Open <strong>“eh”</strong> (<code>/ɛ/</code>), like <em>bed</em></td>
+<td align="left">père</td>
+<td align="left"><code>/pɛʁ/</code> (pehr)</td>
+<td align="left">father</td>
+</tr>
+<tr>
+<td align="center"><code>ê</code></td>
+<td align="left">Accent circonflexe</td>
+<td align="left">Open <strong>“eh”</strong> (<code>/ɛ/</code>), often marks a historic <code>s</code></td>
+<td align="left">forêt</td>
+<td align="left"><code>/fɔ.ʁɛ/</code> (foh-reh)</td>
+<td align="left">forest</td>
+</tr>
+<tr>
+<td align="center"><code>à</code> / <code>ù</code></td>
+<td align="left">Accent grave</td>
+<td align="left">Does not change sound; distinguishes words (<em>à</em> vs <em>a</em>)</td>
+<td align="left">là</td>
+<td align="left"><code>/la/</code> (lah)</td>
+<td align="left">there</td>
+</tr>
+<tr>
+<td align="center"><code>ç</code></td>
+<td align="left">Cédille</td>
+<td align="left">Makes <code>c</code> sound like <strong>“s”</strong> (<code>/s/</code>) before <code>a</code>, <code>o</code>, <code>u</code></td>
+<td align="left">garçon</td>
+<td align="left"><code>/ɡaʁ.sɔ̃/</code> (gar-sohn)</td>
+<td align="left">boy</td>
+</tr>
+<tr>
+<td align="center"><code>ë</code> / <code>ï</code></td>
+<td align="left">Tréma</td>
+<td align="left">Pronounce the second vowel separately</td>
+<td align="left">Noël</td>
+<td align="left"><code>/nɔ.ɛl/</code> (noh-el)</td>
+<td align="left">Christmas</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="2-essential-vowel--consonant-combinations">2. Essential Vowel &#x26; Consonant Combinations</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Spelling</th>
+<th align="left">Phonics</th>
+<th align="left">English Approximation</th>
+<th align="left">French</th>
+<th align="left">Word Phonics</th>
+<th align="left">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>ou</code></td>
+<td align="left"><code>/u/</code></td>
+<td align="left"><strong>“oo”</strong> as in <em>food</em></td>
+<td align="left">nous</td>
+<td align="left"><code>/nu/</code> (noo)</td>
+<td align="left">we</td>
+</tr>
+<tr>
+<td align="left"><code>oi</code></td>
+<td align="left"><code>/wa/</code></td>
+<td align="left"><strong>“wah”</strong> as in <em>water</em></td>
+<td align="left">moi</td>
+<td align="left"><code>/mwa/</code> (mwah)</td>
+<td align="left">me</td>
+</tr>
+<tr>
+<td align="left"><code>au</code> / <code>eau</code></td>
+<td align="left"><code>/o/</code></td>
+<td align="left"><strong>“oh”</strong> as in <em>go</em></td>
+<td align="left">eau</td>
+<td align="left"><code>/o/</code> (oh)</td>
+<td align="left">water</td>
+</tr>
+<tr>
+<td align="left"><code>ai</code> / <code>ei</code></td>
+<td align="left"><code>/ɛ/</code></td>
+<td align="left"><strong>“eh”</strong> as in <em>bed</em></td>
+<td align="left">maison</td>
+<td align="left"><code>/mɛ.zɔ̃/</code> (meh-zohn)</td>
+<td align="left">house</td>
+</tr>
+<tr>
+<td align="left"><code>eu</code> / <code>œu</code></td>
+<td align="left"><code>/ø/</code> or <code>/œ/</code></td>
+<td align="left">Rounded <strong>“uh”</strong></td>
+<td align="left">fleur</td>
+<td align="left"><code>/flœʁ/</code> (fluhr)</td>
+<td align="left">flower</td>
+</tr>
+<tr>
+<td align="left"><code>ch</code></td>
+<td align="left"><code>/ʃ/</code></td>
+<td align="left"><strong>“sh”</strong> as in <em>shoe</em> (never <em>ch</em> as in <em>chair</em>)</td>
+<td align="left">chocolat</td>
+<td align="left"><code>/ʃɔ.kɔ.la/</code> (shoh-koh-lah)</td>
+<td align="left">chocolate</td>
+</tr>
+<tr>
+<td align="left"><code>qu</code></td>
+<td align="left"><code>/k/</code></td>
+<td align="left">Hard <strong>“k”</strong> (never <em>kw</em>)</td>
+<td align="left">qui</td>
+<td align="left"><code>/ki/</code> (kee)</td>
+<td align="left">who</td>
+</tr>
+<tr>
+<td align="left"><code>gn</code></td>
+<td align="left"><code>/ɲ/</code></td>
+<td align="left"><strong>“ny”</strong> as in <em>canyon</em></td>
+<td align="left">montagne</td>
+<td align="left"><code>/mɔ̃.taɲ/</code> (mohn-tah-nyuh)</td>
+<td align="left">mountain</td>
+</tr>
+<tr>
+<td align="left"><code>j</code> / <code>g</code> <em>(+e, i, y)</em></td>
+<td align="left"><code>/ʒ/</code></td>
+<td align="left">Soft <strong>“zh”</strong> as in <em>measure</em></td>
+<td align="left">je</td>
+<td align="left"><code>/ʒə/</code> (zhuh)</td>
+<td align="left">I</td>
+</tr>
+<tr>
+<td align="left"><code>r</code></td>
+<td align="left"><code>/ʁ/</code></td>
+<td align="left">Soft uvular <strong>“r”</strong> at the back of the throat</td>
+<td align="left">rue</td>
+<td align="left"><code>/ʁy/</code> (ryu)</td>
+<td align="left">street</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-nasal-vowels">3. Nasal Vowels</h2>
+<p>When a vowel is followed by <code>n</code> or <code>m</code> at the end of a syllable or word, the air flows through the nose and the <code>n</code>/<code>m</code> itself is <strong>not</strong> pronounced.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Spelling</th>
+<th align="left">Phonics</th>
+<th align="left">French</th>
+<th align="left">Word Phonics</th>
+<th align="left">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>an</code> / <code>am</code> / <code>en</code> / <code>em</code></td>
+<td align="left"><code>/ɑ̃/</code></td>
+<td align="left">enfant</td>
+<td align="left"><code>/ɑ̃.fɑ̃/</code> (ahn-fahn)</td>
+<td align="left">child</td>
+</tr>
+<tr>
+<td align="left"><code>in</code> / <code>im</code> / <code>ain</code> / <code>ein</code></td>
+<td align="left"><code>/ɛ̃/</code></td>
+<td align="left">matin</td>
+<td align="left"><code>/ma.tɛ̃/</code> (mah-tan)</td>
+<td align="left">morning</td>
+</tr>
+<tr>
+<td align="left"><code>on</code> / <code>om</code></td>
+<td align="left"><code>/ɔ̃/</code></td>
+<td align="left">bon</td>
+<td align="left"><code>/bɔ̃/</code> (bohn)</td>
+<td align="left">good</td>
+</tr>
+<tr>
+<td align="left"><code>un</code> / <code>um</code></td>
+<td align="left"><code>/œ̃/</code></td>
+<td align="left">lundi</td>
+<td align="left"><code>/lœ̃.di/</code> (luhn-dee)</td>
+<td align="left">Monday</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="4-silent-final-letters--liaison">4. Silent Final Letters &#x26; Liaison</h2>
+<ul>
+<li><strong>General rule:</strong> Most final consonants (<code>s</code>, <code>t</code>, <code>d</code>, <code>x</code>, <code>z</code>, <code>p</code>) are <strong>silent</strong> at the end of a word:
+<ul>
+<li><span lang="fr">petit</span> (<code>/pə.ti/</code>, <em>puh-tee</em> — small)</li>
+<li><span lang="fr">beaucoup</span> (<code>/bo.ku/</code>, <em>boh-koo</em> — a lot)</li>
+</ul>
+</li>
+<li><strong>Exceptions (<code>CaReFuL</code>):</strong> Final <code>c</code>, <code>r</code>, <code>f</code>, <code>l</code> are usually <strong>pronounced</strong>:
+<ul>
+<li><span lang="fr">avec</span> (<code>/a.vɛk/</code>, <em>ah-vek</em> — with), <span lang="fr">neuf</span> (<code>/nœf/</code>, <em>nuhf</em> — nine), <span lang="fr">hôtel</span> (<code>/o.tɛl/</code>, <em>oh-tel</em> — hotel)</li>
+</ul>
+</li>
+<li><strong>Liaison:</strong> When a word ending in a silent consonant is followed by a word starting with a vowel or silent <code>h</code>, link them together:
+<ul>
+<li><span lang="fr">les amis</span> (<code>/le.z‿a.mi/</code>, <em>lay-zah-mee</em> — the friends)</li>
+<li><span lang="fr">vous avez</span> (<code>/vu.z‿a.ve/</code>, <em>voo-zah-vay</em> — you have)</li>
+</ul>
+</li>
+</ul>  </article> </main> </div> <dialog id="site-search-modal" class="search-modal" aria-label="Search lessons"> <div class="search-modal__header"> <svg class="search-modal__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="site-search-input" class="search-modal__input" placeholder="Search this page or all lessons..." aria-label="Search this page or all lessons"> <button type="button" id="site-search-close" class="icon-btn" aria-label="Close search">
+✕
+</button> </div> <div id="site-search-results" class="search-modal__results"></div> </dialog> <script>(function(){const baseUrl = "/french_lesson";
+
+      window.__FRENCH_LESSON_BASE__ = baseUrl;
+    })();</script> <script type="module" src="/french_lesson/_astro/LessonLayout.astro_astro_type_script_index_0_lang.WFJnjKwh.js"></script> </body> </html>

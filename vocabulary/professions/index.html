@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Professions — French Lessons</title><script>
+      (() => {
+        const saved = localStorage.getItem('french_lesson_theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+
+        const collapsed = localStorage.getItem('french_lesson_sidebar_collapsed') === 'true';
+        document.documentElement.dataset.sidebarCollapsed = collapsed ? 'true' : 'false';
+      })();
+    </script><link rel="stylesheet" href="/french_lesson/_astro/_slug_.Bdc5nPOK.css"></head> <body> <div class="layout-shell"> <aside class="sidebar" id="lesson-sidebar"> <div class="sidebar__brand"> <a href="/french_lesson/" class="sidebar__title">🇫🇷 French Lessons</a> <div class="sidebar__actions"> <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+🌓
+</button> <button type="button" class="icon-btn" id="sidebar-collapse" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m16 15-3-3 3-3"></path> </svg> </button> </div> </div> <div class="sidebar-search"> <svg class="sidebar-search__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="sidebar-search" class="sidebar-search__input" placeholder="Filter lessons..." aria-label="Filter sidebar lessons"> <button type="button" id="sidebar-search-clear" class="sidebar-search__clear" aria-label="Clear sidebar filter" hidden>
+×
+</button> </div> <nav aria-label="Lesson navigation"> <div class="nav-group"> <p class="nav-group__label">Vocabulary</p> <ul class="nav-list"> <li> <a href="/french_lesson/vocabulary/alphabets" class="nav-link"> Alphabets (A–Z) </a> </li><li> <a href="/french_lesson/vocabulary/numbers" class="nav-link"> Numbers (0–99) </a> </li><li> <a href="/french_lesson/vocabulary/dates" class="nav-link"> Dates &amp; Time </a> </li><li> <a href="/french_lesson/vocabulary/dates2" class="nav-link"> Dates &amp; Time (Unified) </a> </li><li> <a href="/french_lesson/vocabulary/questions" class="nav-link"> Questions (What, When, Who) </a> </li><li> <a href="/french_lesson/vocabulary/greetings" class="nav-link"> Greetings </a> </li><li> <a href="/french_lesson/vocabulary/conversations" class="nav-link"> Conversations </a> </li><li> <a href="/french_lesson/vocabulary/professions" class="nav-link is-active"> Professions </a> </li><li> <a href="/french_lesson/vocabulary/preferences" class="nav-link"> Preferences </a> </li> </ul> </div> <div class="nav-group" style="margin-top: 1rem;"> <p class="nav-group__label">Grammar</p> <ul class="nav-list"> <li> <a href="/french_lesson/grammar/articles-and-pronouns" class="nav-link"> Articles &amp; Pronouns </a> </li><li> <a href="/french_lesson/grammar/phonics" class="nav-link"> Phonics &amp; Accents </a> </li><li> <a href="/french_lesson/grammar/pronunciation" class="nav-link"> Pronunciation Guide </a> </li> </ul> </div> <p id="sidebar-search-empty" class="sidebar-search__empty" hidden>
+No matching lessons
+</p> </nav> </aside> <main class="main-content"> <header class="lesson-header"> <div class="lesson-header__left"> <button type="button" class="btn icon-btn sidebar-expand-btn" id="sidebar-expand" aria-label="Expand sidebar" aria-expanded="false" title="Expand sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m14 9 3 3-3 3"></path> </svg> </button> <h1 style="margin: 0;">Professions</h1> </div> <div class="lesson-actions"> <button type="button" class="btn site-search-btn" id="site-search-open" aria-label="Search site and page" title="Search lessons and this page (Ctrl+K)"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <span>Search</span> <kbd class="search-kbd">⌘K</kbd> </button> <a href="/french_lesson/anki/vocabulary/professions.csv" download class="btn btn--primary">
+⬇ Download Anki CSV (4)
+</a> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="Z1vRut4" component-url="/french_lesson/_astro/AuthButton.CdZiAUaK.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;baseUrl&quot;:[0,&quot;/french_lesson&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;AuthButton&quot;,&quot;value&quot;:true}"></astro-island> </div> </header> <astro-island uid="Z164qa5" component-url="/french_lesson/_astro/FlashcardDeck.RQKT61bq.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;cards&quot;:[1,[[0,{&quot;id&quot;:[0,&quot;professeur-professeure-or-professeur-0&quot;],&quot;french&quot;:[0,&quot;professeur / professeure (or professeur)&quot;],&quot;phonics&quot;:[0,&quot;/pʁɔ.fɛ.sœʁ/ (proh-feh-sur)&quot;],&quot;meaning&quot;:[0,&quot;teacher&quot;]}],[0,{&quot;id&quot;:[0,&quot;artiste-1&quot;],&quot;french&quot;:[0,&quot;artiste&quot;],&quot;phonics&quot;:[0,&quot;/aʁ.tist/ (ahr-teest)&quot;],&quot;meaning&quot;:[0,&quot;artist&quot;]}],[0,{&quot;id&quot;:[0,&quot;medecin-2&quot;],&quot;french&quot;:[0,&quot;médecin&quot;],&quot;phonics&quot;:[0,&quot;/med.sɛ̃/ (mayd-san)&quot;],&quot;meaning&quot;:[0,&quot;doctor&quot;]}],[0,{&quot;id&quot;:[0,&quot;ingenieur-ingenieure-or-ingenieur-3&quot;],&quot;french&quot;:[0,&quot;ingénieur / ingénieure (or ingénieur)&quot;],&quot;phonics&quot;:[0,&quot;/ɛ̃.ʒe.njœʁ/ (an-zhay-nyur)&quot;],&quot;meaning&quot;:[0,&quot;engineer&quot;]}]]],&quot;lessonId&quot;:[0,&quot;vocabulary/professions&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;FlashcardDeck&quot;,&quot;value&quot;:true}" await-children><section class="fc-deck" aria-label="Interactive Flashcards"><div class="fc-deck__top"><strong>Flashcards (1 / 4)</strong><div class="fc-deck__stats"><span>Mastered: 0 / 4 (0%)</span><button type="button" class="btn">Filter: Unmastered</button><button type="button" class="btn">Shuffle</button></div></div><div class="fc-progress" aria-label="Mastery 0%"><div class="fc-progress__bar" style="width:0%;"></div></div><div class="fc-card" role="button" tabindex="0"><div class="fc-card__french"><span>professeur / professeure (or professeur)</span><button type="button" class="fc-card__tts" title="Listen: professeur / professeure (or professeur)" aria-label="Pronounce professeur / professeure (or professeur) in French">🔊</button></div><div class="fc-card__hint">Click card (or press Space) to reveal phonics &amp; meaning</div></div><div class="fc-controls"><div class="fc-controls__group"><button type="button" class="btn">← Prev</button><button type="button" class="btn">Next →</button></div><div class="fc-controls__group"><button type="button" class="btn fc-btn-learning">Still Learning</button><button type="button" class="btn fc-btn-mastered">✓ Mastered</button></div></div><div class="fc-sync"><span>Progress: saved locally</span><label>Sync ID: <input type="text" class="fc-sync__input" placeholder="optional username" value/></label></div></section><!--astro:end--></astro-island> <article class="lesson-body">  <p>Click any <code>🔊</code> icon below to hear the French pronunciation.</p>
+<table>
+<thead>
+<tr>
+<th align="left">English</th>
+<th align="left">Male (Masculine)</th>
+<th align="left">Female (Feminine)</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">teacher</td>
+<td align="left"><strong>professeur</strong></td>
+<td align="left"><strong>professeure</strong> <em>(or professeur)</em></td>
+<td align="left"><code>/pʁɔ.fɛ.sœʁ/</code> (proh-feh-sur)</td>
+</tr>
+<tr>
+<td align="left">artist</td>
+<td align="left"><strong>artiste</strong></td>
+<td align="left"><strong>artiste</strong></td>
+<td align="left"><code>/aʁ.tist/</code> (ahr-teest)</td>
+</tr>
+<tr>
+<td align="left">doctor</td>
+<td align="left"><strong>médecin</strong></td>
+<td align="left"><strong>médecin</strong></td>
+<td align="left"><code>/med.sɛ̃/</code> (mayd-san)</td>
+</tr>
+<tr>
+<td align="left">engineer</td>
+<td align="left"><strong>ingénieur</strong></td>
+<td align="left"><strong>ingénieure</strong> <em>(or ingénieur)</em></td>
+<td align="left"><code>/ɛ̃.ʒe.njœʁ/</code> (an-zhay-nyur)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="grammar-notes">Grammar Notes</h2>
+<ul>
+<li><strong>No article after <em>être</em>:</strong> When stating someone’s profession in French, do <strong>not</strong> use <em>un</em> or <em>une</em>:
+<ul>
+<li><em>Il est <strong>professeur</strong>.</em> — He is a teacher.</li>
+<li><em>Elle est <strong>médecin</strong>.</em> — She is a doctor.</li>
+</ul>
+</li>
+<li><strong>With an adjective, use the article:</strong>
+<ul>
+<li><em>C’est <strong>un</strong> bon <strong>ingénieur</strong>.</em> — He is a good engineer.</li>
+<li><em>C’est <strong>une</strong> grande <strong>artiste</strong>.</em> — She is a great artist.</li>
+</ul>
+</li>
+<li><strong>Invariable &#x26; <code>-e</code> endings:</strong>
+<ul>
+<li>Words ending in <code>-e</code> like <strong>artiste</strong> stay the same for both masculine and feminine (<em>un artiste</em> / <em>une artiste</em>).</li>
+<li><strong>Médecin</strong> is traditionally the same for both (<em>un médecin</em> / <em>une médecin</em>).</li>
+<li><strong>Professeure</strong> and <strong>ingénieure</strong> add <code>-e</code> in modern French (the pronunciation stays the same).</li>
+</ul>
+</li>
+</ul>  </article> </main> </div> <dialog id="site-search-modal" class="search-modal" aria-label="Search lessons"> <div class="search-modal__header"> <svg class="search-modal__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="site-search-input" class="search-modal__input" placeholder="Search this page or all lessons..." aria-label="Search this page or all lessons"> <button type="button" id="site-search-close" class="icon-btn" aria-label="Close search">
+✕
+</button> </div> <div id="site-search-results" class="search-modal__results"></div> </dialog> <script>(function(){const baseUrl = "/french_lesson";
+
+      window.__FRENCH_LESSON_BASE__ = baseUrl;
+    })();</script> <script type="module" src="/french_lesson/_astro/LessonLayout.astro_astro_type_script_index_0_lang.WFJnjKwh.js"></script> </body> </html>

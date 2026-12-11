@@ -1,0 +1,446 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Alphabets (A–Z) — French Lessons</title><script>
+      (() => {
+        const saved = localStorage.getItem('french_lesson_theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+
+        const collapsed = localStorage.getItem('french_lesson_sidebar_collapsed') === 'true';
+        document.documentElement.dataset.sidebarCollapsed = collapsed ? 'true' : 'false';
+      })();
+    </script><link rel="stylesheet" href="/french_lesson/_astro/_slug_.Bdc5nPOK.css"></head> <body> <div class="layout-shell"> <aside class="sidebar" id="lesson-sidebar"> <div class="sidebar__brand"> <a href="/french_lesson/" class="sidebar__title">🇫🇷 French Lessons</a> <div class="sidebar__actions"> <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+🌓
+</button> <button type="button" class="icon-btn" id="sidebar-collapse" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m16 15-3-3 3-3"></path> </svg> </button> </div> </div> <div class="sidebar-search"> <svg class="sidebar-search__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="sidebar-search" class="sidebar-search__input" placeholder="Filter lessons..." aria-label="Filter sidebar lessons"> <button type="button" id="sidebar-search-clear" class="sidebar-search__clear" aria-label="Clear sidebar filter" hidden>
+×
+</button> </div> <nav aria-label="Lesson navigation"> <div class="nav-group"> <p class="nav-group__label">Vocabulary</p> <ul class="nav-list"> <li> <a href="/french_lesson/vocabulary/alphabets" class="nav-link is-active"> Alphabets (A–Z) </a> </li><li> <a href="/french_lesson/vocabulary/numbers" class="nav-link"> Numbers (0–99) </a> </li><li> <a href="/french_lesson/vocabulary/dates" class="nav-link"> Dates &amp; Time </a> </li><li> <a href="/french_lesson/vocabulary/dates2" class="nav-link"> Dates &amp; Time (Unified) </a> </li><li> <a href="/french_lesson/vocabulary/questions" class="nav-link"> Questions (What, When, Who) </a> </li><li> <a href="/french_lesson/vocabulary/greetings" class="nav-link"> Greetings </a> </li><li> <a href="/french_lesson/vocabulary/conversations" class="nav-link"> Conversations </a> </li><li> <a href="/french_lesson/vocabulary/professions" class="nav-link"> Professions </a> </li><li> <a href="/french_lesson/vocabulary/preferences" class="nav-link"> Preferences </a> </li> </ul> </div> <div class="nav-group" style="margin-top: 1rem;"> <p class="nav-group__label">Grammar</p> <ul class="nav-list"> <li> <a href="/french_lesson/grammar/articles-and-pronouns" class="nav-link"> Articles &amp; Pronouns </a> </li><li> <a href="/french_lesson/grammar/phonics" class="nav-link"> Phonics &amp; Accents </a> </li><li> <a href="/french_lesson/grammar/pronunciation" class="nav-link"> Pronunciation Guide </a> </li> </ul> </div> <p id="sidebar-search-empty" class="sidebar-search__empty" hidden>
+No matching lessons
+</p> </nav> </aside> <main class="main-content"> <header class="lesson-header"> <div class="lesson-header__left"> <button type="button" class="btn icon-btn sidebar-expand-btn" id="sidebar-expand" aria-label="Expand sidebar" aria-expanded="false" title="Expand sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m14 9 3 3-3 3"></path> </svg> </button> <h1 style="margin: 0;">Alphabets (A–Z)</h1> </div> <div class="lesson-actions"> <button type="button" class="btn site-search-btn" id="site-search-open" aria-label="Search site and page" title="Search lessons and this page (Ctrl+K)"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <span>Search</span> <kbd class="search-kbd">⌘K</kbd> </button> <a href="/french_lesson/anki/vocabulary/alphabets.csv" download class="btn btn--primary">
+⬇ Download Anki CSV (26)
+</a> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="Z1vRut4" component-url="/french_lesson/_astro/AuthButton.CdZiAUaK.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;baseUrl&quot;:[0,&quot;/french_lesson&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;AuthButton&quot;,&quot;value&quot;:true}"></astro-island> </div> </header> <astro-island uid="jNs94" component-url="/french_lesson/_astro/FlashcardDeck.RQKT61bq.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;cards&quot;:[1,[[0,{&quot;id&quot;:[0,&quot;ami-0&quot;],&quot;french&quot;:[0,&quot;ami&quot;],&quot;phonics&quot;:[0,&quot;/a.mi/ (ah-mee)&quot;],&quot;meaning&quot;:[0,&quot;friend&quot;]}],[0,{&quot;id&quot;:[0,&quot;bonjour-1&quot;],&quot;french&quot;:[0,&quot;bonjour&quot;],&quot;phonics&quot;:[0,&quot;/bɔ̃.ʒuʁ/ (bohn-zhoor)&quot;],&quot;meaning&quot;:[0,&quot;hello&quot;]}],[0,{&quot;id&quot;:[0,&quot;chat-2&quot;],&quot;french&quot;:[0,&quot;chat&quot;],&quot;phonics&quot;:[0,&quot;/ʃa/ (shah)&quot;],&quot;meaning&quot;:[0,&quot;cat&quot;]}],[0,{&quot;id&quot;:[0,&quot;deux-3&quot;],&quot;french&quot;:[0,&quot;deux&quot;],&quot;phonics&quot;:[0,&quot;/dø/ (duh)&quot;],&quot;meaning&quot;:[0,&quot;two&quot;]}],[0,{&quot;id&quot;:[0,&quot;eau-4&quot;],&quot;french&quot;:[0,&quot;eau&quot;],&quot;phonics&quot;:[0,&quot;/o/ (oh)&quot;],&quot;meaning&quot;:[0,&quot;water&quot;]}],[0,{&quot;id&quot;:[0,&quot;fleur-5&quot;],&quot;french&quot;:[0,&quot;fleur&quot;],&quot;phonics&quot;:[0,&quot;/flœʁ/ (fluhr)&quot;],&quot;meaning&quot;:[0,&quot;flower&quot;]}],[0,{&quot;id&quot;:[0,&quot;grand-6&quot;],&quot;french&quot;:[0,&quot;grand&quot;],&quot;phonics&quot;:[0,&quot;/ɡʁɑ̃/ (grahn)&quot;],&quot;meaning&quot;:[0,&quot;big / tall&quot;]}],[0,{&quot;id&quot;:[0,&quot;hotel-7&quot;],&quot;french&quot;:[0,&quot;hôtel&quot;],&quot;phonics&quot;:[0,&quot;/o.tɛl/ (oh-tel)&quot;],&quot;meaning&quot;:[0,&quot;hotel (h is silent)&quot;]}],[0,{&quot;id&quot;:[0,&quot;ici-8&quot;],&quot;french&quot;:[0,&quot;ici&quot;],&quot;phonics&quot;:[0,&quot;/i.si/ (ee-see)&quot;],&quot;meaning&quot;:[0,&quot;here&quot;]}],[0,{&quot;id&quot;:[0,&quot;jour-9&quot;],&quot;french&quot;:[0,&quot;jour&quot;],&quot;phonics&quot;:[0,&quot;/ʒuʁ/ (zhoor)&quot;],&quot;meaning&quot;:[0,&quot;day&quot;]}],[0,{&quot;id&quot;:[0,&quot;kilo-10&quot;],&quot;french&quot;:[0,&quot;kilo&quot;],&quot;phonics&quot;:[0,&quot;/ki.lo/ (kee-loh)&quot;],&quot;meaning&quot;:[0,&quot;kilo&quot;]}],[0,{&quot;id&quot;:[0,&quot;livre-11&quot;],&quot;french&quot;:[0,&quot;livre&quot;],&quot;phonics&quot;:[0,&quot;/livʁ/ (lee-vruh)&quot;],&quot;meaning&quot;:[0,&quot;book&quot;]}],[0,{&quot;id&quot;:[0,&quot;merci-12&quot;],&quot;french&quot;:[0,&quot;merci&quot;],&quot;phonics&quot;:[0,&quot;/mɛʁ.si/ (mehr-see)&quot;],&quot;meaning&quot;:[0,&quot;thank you&quot;]}],[0,{&quot;id&quot;:[0,&quot;nuit-13&quot;],&quot;french&quot;:[0,&quot;nuit&quot;],&quot;phonics&quot;:[0,&quot;/nɥi/ (nwee)&quot;],&quot;meaning&quot;:[0,&quot;night&quot;]}],[0,{&quot;id&quot;:[0,&quot;oui-14&quot;],&quot;french&quot;:[0,&quot;oui&quot;],&quot;phonics&quot;:[0,&quot;/wi/ (wee)&quot;],&quot;meaning&quot;:[0,&quot;yes&quot;]}],[0,{&quot;id&quot;:[0,&quot;pain-15&quot;],&quot;french&quot;:[0,&quot;pain&quot;],&quot;phonics&quot;:[0,&quot;/pɛ̃/ (pan)&quot;],&quot;meaning&quot;:[0,&quot;bread&quot;]}],[0,{&quot;id&quot;:[0,&quot;quatre-16&quot;],&quot;french&quot;:[0,&quot;quatre&quot;],&quot;phonics&quot;:[0,&quot;/katʁ/ (kat-ruh)&quot;],&quot;meaning&quot;:[0,&quot;four&quot;]}],[0,{&quot;id&quot;:[0,&quot;rouge-17&quot;],&quot;french&quot;:[0,&quot;rouge&quot;],&quot;phonics&quot;:[0,&quot;/ʁuʒ/ (roozh)&quot;],&quot;meaning&quot;:[0,&quot;red&quot;]}],[0,{&quot;id&quot;:[0,&quot;soleil-18&quot;],&quot;french&quot;:[0,&quot;soleil&quot;],&quot;phonics&quot;:[0,&quot;/sɔ.lɛj/ (soh-lay)&quot;],&quot;meaning&quot;:[0,&quot;sun&quot;]}],[0,{&quot;id&quot;:[0,&quot;table-19&quot;],&quot;french&quot;:[0,&quot;table&quot;],&quot;phonics&quot;:[0,&quot;/tabl/ (tah-bluh)&quot;],&quot;meaning&quot;:[0,&quot;table&quot;]}],[0,{&quot;id&quot;:[0,&quot;un-20&quot;],&quot;french&quot;:[0,&quot;un&quot;],&quot;phonics&quot;:[0,&quot;/œ̃/ (uhn)&quot;],&quot;meaning&quot;:[0,&quot;one&quot;]}],[0,{&quot;id&quot;:[0,&quot;vert-21&quot;],&quot;french&quot;:[0,&quot;vert&quot;],&quot;phonics&quot;:[0,&quot;/vɛʁ/ (vehr)&quot;],&quot;meaning&quot;:[0,&quot;green&quot;]}],[0,{&quot;id&quot;:[0,&quot;wagon-22&quot;],&quot;french&quot;:[0,&quot;wagon&quot;],&quot;phonics&quot;:[0,&quot;/va.ɡɔ̃/ (vah-gohn)&quot;],&quot;meaning&quot;:[0,&quot;train car&quot;]}],[0,{&quot;id&quot;:[0,&quot;taxi-23&quot;],&quot;french&quot;:[0,&quot;taxi&quot;],&quot;phonics&quot;:[0,&quot;/tak.si/ (tahk-see)&quot;],&quot;meaning&quot;:[0,&quot;taxi&quot;]}],[0,{&quot;id&quot;:[0,&quot;yeux-24&quot;],&quot;french&quot;:[0,&quot;yeux&quot;],&quot;phonics&quot;:[0,&quot;/jø/ (yuh)&quot;],&quot;meaning&quot;:[0,&quot;eyes&quot;]}],[0,{&quot;id&quot;:[0,&quot;zero-25&quot;],&quot;french&quot;:[0,&quot;zéro&quot;],&quot;phonics&quot;:[0,&quot;/ze.ʁo/ (zay-roh)&quot;],&quot;meaning&quot;:[0,&quot;zero&quot;]}]]],&quot;lessonId&quot;:[0,&quot;vocabulary/alphabets&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;FlashcardDeck&quot;,&quot;value&quot;:true}" await-children><section class="fc-deck" aria-label="Interactive Flashcards"><div class="fc-deck__top"><strong>Flashcards (1 / 26)</strong><div class="fc-deck__stats"><span>Mastered: 0 / 26 (0%)</span><button type="button" class="btn">Filter: Unmastered</button><button type="button" class="btn">Shuffle</button></div></div><div class="fc-progress" aria-label="Mastery 0%"><div class="fc-progress__bar" style="width:0%;"></div></div><div class="fc-card" role="button" tabindex="0"><div class="fc-card__french"><span>ami</span><button type="button" class="fc-card__tts" title="Listen: ami" aria-label="Pronounce ami in French">🔊</button></div><div class="fc-card__hint">Click card (or press Space) to reveal phonics &amp; meaning</div></div><div class="fc-controls"><div class="fc-controls__group"><button type="button" class="btn">← Prev</button><button type="button" class="btn">Next →</button></div><div class="fc-controls__group"><button type="button" class="btn fc-btn-learning">Still Learning</button><button type="button" class="btn fc-btn-mastered">✓ Mastered</button></div></div><div class="fc-sync"><span>Progress: saved locally</span><label>Sync ID: <input type="text" class="fc-sync__input" placeholder="optional username" value/></label></div></section><!--astro:end--></astro-island> <article class="lesson-body">  <p>Click the <code>🔊</code> icon next to any letter or sample word to hear its French pronunciation.</p>
+<h2 id="the-26-letters-az">The 26 Letters (A–Z)</h2>
+<table>
+<thead>
+<tr>
+<th align="center">Letter</th>
+<th align="left">Phonics (Letter Name)</th>
+<th align="left">French</th>
+<th align="left">Word Phonics</th>
+<th align="left">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><span lang="fr">A</span></td>
+<td align="left"><code>/a/</code> (ah)</td>
+<td align="left">ami</td>
+<td align="left"><code>/a.mi/</code> (ah-mee)</td>
+<td align="left">friend</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">B</span></td>
+<td align="left"><code>/be/</code> (bay)</td>
+<td align="left">bonjour</td>
+<td align="left"><code>/bɔ̃.ʒuʁ/</code> (bohn-zhoor)</td>
+<td align="left">hello</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">C</span></td>
+<td align="left"><code>/se/</code> (say)</td>
+<td align="left">chat</td>
+<td align="left"><code>/ʃa/</code> (shah)</td>
+<td align="left">cat</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">D</span></td>
+<td align="left"><code>/de/</code> (day)</td>
+<td align="left">deux</td>
+<td align="left"><code>/dø/</code> (duh)</td>
+<td align="left">two</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">E</span></td>
+<td align="left"><code>/ə/</code> (uh)</td>
+<td align="left">eau</td>
+<td align="left"><code>/o/</code> (oh)</td>
+<td align="left">water</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">F</span></td>
+<td align="left"><code>/ɛf/</code> (eff)</td>
+<td align="left">fleur</td>
+<td align="left"><code>/flœʁ/</code> (fluhr)</td>
+<td align="left">flower</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">G</span></td>
+<td align="left"><code>/ʒe/</code> (zhay)</td>
+<td align="left">grand</td>
+<td align="left"><code>/ɡʁɑ̃/</code> (grahn)</td>
+<td align="left">big / tall</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">H</span></td>
+<td align="left"><code>/aʃ/</code> (ahsh)</td>
+<td align="left">hôtel</td>
+<td align="left"><code>/o.tɛl/</code> (oh-tel)</td>
+<td align="left">hotel <em>(h is silent)</em></td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">I</span></td>
+<td align="left"><code>/i/</code> (ee)</td>
+<td align="left">ici</td>
+<td align="left"><code>/i.si/</code> (ee-see)</td>
+<td align="left">here</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">J</span></td>
+<td align="left"><code>/ʒi/</code> (zhee)</td>
+<td align="left">jour</td>
+<td align="left"><code>/ʒuʁ/</code> (zhoor)</td>
+<td align="left">day</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">K</span></td>
+<td align="left"><code>/ka/</code> (kah)</td>
+<td align="left">kilo</td>
+<td align="left"><code>/ki.lo/</code> (kee-loh)</td>
+<td align="left">kilo</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">L</span></td>
+<td align="left"><code>/ɛl/</code> (ell)</td>
+<td align="left">livre</td>
+<td align="left"><code>/livʁ/</code> (lee-vruh)</td>
+<td align="left">book</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">M</span></td>
+<td align="left"><code>/ɛm/</code> (emm)</td>
+<td align="left">merci</td>
+<td align="left"><code>/mɛʁ.si/</code> (mehr-see)</td>
+<td align="left">thank you</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">N</span></td>
+<td align="left"><code>/ɛn/</code> (enn)</td>
+<td align="left">nuit</td>
+<td align="left"><code>/nɥi/</code> (nwee)</td>
+<td align="left">night</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">O</span></td>
+<td align="left"><code>/o/</code> (oh)</td>
+<td align="left">oui</td>
+<td align="left"><code>/wi/</code> (wee)</td>
+<td align="left">yes</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">P</span></td>
+<td align="left"><code>/pe/</code> (pay)</td>
+<td align="left">pain</td>
+<td align="left"><code>/pɛ̃/</code> (pan)</td>
+<td align="left">bread</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">Q</span></td>
+<td align="left"><code>/ky/</code> (kyu)</td>
+<td align="left">quatre</td>
+<td align="left"><code>/katʁ/</code> (kat-ruh)</td>
+<td align="left">four</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">R</span></td>
+<td align="left"><code>/ɛʁ/</code> (ehr)</td>
+<td align="left">rouge</td>
+<td align="left"><code>/ʁuʒ/</code> (roozh)</td>
+<td align="left">red</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">S</span></td>
+<td align="left"><code>/ɛs/</code> (ess)</td>
+<td align="left">soleil</td>
+<td align="left"><code>/sɔ.lɛj/</code> (soh-lay)</td>
+<td align="left">sun</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">T</span></td>
+<td align="left"><code>/te/</code> (tay)</td>
+<td align="left">table</td>
+<td align="left"><code>/tabl/</code> (tah-bluh)</td>
+<td align="left">table</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">U</span></td>
+<td align="left"><code>/y/</code> (yu)</td>
+<td align="left">un</td>
+<td align="left"><code>/œ̃/</code> (uhn)</td>
+<td align="left">one</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">V</span></td>
+<td align="left"><code>/ve/</code> (vay)</td>
+<td align="left">vert</td>
+<td align="left"><code>/vɛʁ/</code> (vehr)</td>
+<td align="left">green</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">W</span></td>
+<td align="left"><code>/du.blə.ve/</code> (doo-bluh-vay)</td>
+<td align="left">wagon</td>
+<td align="left"><code>/va.ɡɔ̃/</code> (vah-gohn)</td>
+<td align="left">train car</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">X</span></td>
+<td align="left"><code>/iks/</code> (eeks)</td>
+<td align="left">taxi</td>
+<td align="left"><code>/tak.si/</code> (tahk-see)</td>
+<td align="left">taxi</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">Y</span></td>
+<td align="left"><code>/i.ɡʁɛk/</code> (ee-grek)</td>
+<td align="left">yeux</td>
+<td align="left"><code>/jø/</code> (yuh)</td>
+<td align="left">eyes</td>
+</tr>
+<tr>
+<td align="center"><span lang="fr">Z</span></td>
+<td align="left"><code>/zɛd/</code> (zed)</td>
+<td align="left">zéro</td>
+<td align="left"><code>/ze.ʁo/</code> (zay-roh)</td>
+<td align="left">zero</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="french-word-building-blocks-phonics">French Word-Building Blocks (Phonics)</h2>
+<p>The 26 letters above are the <em>spelling</em> alphabet; the building blocks below are how French words are actually pronounced and formed.</p>
+<h3 id="1-the-6-pure-vowels">1. The 6 Pure Vowels</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Letter</th>
+<th align="left">French Sound</th>
+<th align="left">Example</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>a / à / â</strong></td>
+<td align="left"><code>/a/</code> <em>(ah)</em></td>
+<td align="left"><span lang="fr">ami</span></td>
+<td align="left"><code>/a.mi/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>e</strong></td>
+<td align="left"><code>/ə/</code> <em>(uh)</em> at syllable end; <code>/ɛ/</code> <em>(eh)</em> before consonant</td>
+<td align="left"><span lang="fr">le</span>, <span lang="fr">merci</span></td>
+<td align="left"><code>/lə/</code>, <code>/mɛʁ.si/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>i / y</strong></td>
+<td align="left"><code>/i/</code> <em>(ee)</em></td>
+<td align="left"><span lang="fr">ici</span>, <span lang="fr">stylo</span></td>
+<td align="left"><code>/i.si/</code>, <code>/sti.lo/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>o / ô</strong></td>
+<td align="left"><code>/o/</code> <em>(oh)</em> or <code>/ɔ/</code> <em>(aw)</em></td>
+<td align="left"><span lang="fr">zéro</span>, <span lang="fr">porte</span></td>
+<td align="left"><code>/ze.ʁo/</code>, <code>/pɔʁt/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>u / û</strong></td>
+<td align="left"><code>/y/</code> <em>(“ee” with rounded “oo” lips)</em></td>
+<td align="left"><span lang="fr">tu</span>, <span lang="fr">lune</span></td>
+<td align="left"><code>/ty/</code>, <code>/lyn/</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-accents-change-sound-or-meaning">2. Accents (Change Sound or Meaning)</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Accent</th>
+<th align="left">Effect</th>
+<th align="left">Example</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>é</strong> <em>(aigu)</em></td>
+<td align="left">Closed <code>/e/</code> <em>(ay, crisp)</em></td>
+<td align="left"><span lang="fr">zéro</span>, <span lang="fr">café</span></td>
+<td align="left"><code>/ze.ʁo/</code>, <code>/ka.fe/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>è / ê / ë</strong> <em>(grave / circonflexe / tréma)</em></td>
+<td align="left">Open <code>/ɛ/</code> <em>(eh)</em></td>
+<td align="left"><span lang="fr">père</span>, <span lang="fr">fête</span></td>
+<td align="left"><code>/pɛʁ/</code>, <code>/fɛt/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>ç</strong> <em>(cédille)</em></td>
+<td align="left">Forces <code>c</code> to sound like <code>/s/</code> before <code>a, o, u</code></td>
+<td align="left"><span lang="fr">français</span>, <span lang="fr">garçon</span></td>
+<td align="left"><code>/fʁɑ̃.sɛ/</code>, <code>/ɡaʁ.sɔ̃/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>ï / ë / ü</strong> <em>(tréma)</em></td>
+<td align="left">Pronounce the vowel separately (no blend)</td>
+<td align="left"><span lang="fr">maïs</span></td>
+<td align="left"><code>/ma.is/</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-essential-vowel-pairs-23-letters--1-sound">3. Essential Vowel Pairs (2–3 Letters = 1 Sound)</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Building Block</th>
+<th align="left">French Sound</th>
+<th align="left">Example</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>ou</strong></td>
+<td align="left"><code>/u/</code> <em>(oo, like “food”)</em></td>
+<td align="left"><span lang="fr">douze</span></td>
+<td align="left"><code>/duz/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>au / eau</strong></td>
+<td align="left"><code>/o/</code> <em>(oh)</em></td>
+<td align="left"><span lang="fr">eau</span>, <span lang="fr">beau</span></td>
+<td align="left"><code>/o/</code>, <code>/bo/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>ai / ei</strong></td>
+<td align="left"><code>/ɛ/</code> <em>(eh)</em></td>
+<td align="left"><span lang="fr">treize</span>, <span lang="fr">aimer</span></td>
+<td align="left"><code>/tʁɛz/</code>, <code>/ɛ.me/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>oi</strong></td>
+<td align="left"><code>/wa/</code> <em>(wah)</em></td>
+<td align="left"><span lang="fr">trois</span>, <span lang="fr">moi</span></td>
+<td align="left"><code>/tʁwa/</code>, <code>/mwa/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>eu / œu</strong></td>
+<td align="left"><code>/ø/</code> or <code>/œ/</code> <em>(rounded “uh”)</em></td>
+<td align="left"><span lang="fr">deux</span>, <span lang="fr">neuf</span></td>
+<td align="left"><code>/dø/</code>, <code>/nœf/</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="4-the-4-nasal-vowels-vowel--nm-at-syllable-end">4. The 4 Nasal Vowels (<code>vowel + n/m</code> at syllable end)</h3>
+<p>When <code>n</code> or <code>m</code> is <strong>not</strong> followed by a vowel, air flows through the nose and <code>n</code>/<code>m</code> itself is silent.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Building Block</th>
+<th align="left">French Sound</th>
+<th align="left">Example</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>an / am / en / em</strong></td>
+<td align="left"><code>/ɑ̃/</code> <em>(ahn)</em></td>
+<td align="left"><span lang="fr">grand</span>, <span lang="fr">enfant</span></td>
+<td align="left"><code>/ɡʁɑ̃/</code>, <code>/ɑ̃.fɑ̃/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>in / im / ain / ein / yn</strong></td>
+<td align="left"><code>/ɛ̃/</code> <em>(an)</em></td>
+<td align="left"><span lang="fr">pain</span>, <span lang="fr">cinq</span></td>
+<td align="left"><code>/pɛ̃/</code>, <code>/sɛ̃k/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>on / om</strong></td>
+<td align="left"><code>/ɔ̃/</code> <em>(ohn)</em></td>
+<td align="left"><span lang="fr">bonjour</span>, <span lang="fr">onze</span></td>
+<td align="left"><code>/bɔ̃.ʒuʁ/</code>, <code>/ɔ̃z/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>un / um</strong></td>
+<td align="left"><code>/œ̃/</code> <em>(uhn)</em></td>
+<td align="left"><span lang="fr">un</span>, <span lang="fr">parfum</span></td>
+<td align="left"><code>/œ̃/</code>, <code>/paʁ.fœ̃/</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>(Note: when <code>m</code>/<code>n</code> is followed by a vowel, as in <code>a</code> + <code>m</code> + <code>i</code>, it is <strong>not</strong> nasal: <code>/a.mi/</code>.)</em></p>
+<h3 id="5-key-consonants--pairs">5. Key Consonants &#x26; Pairs</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Letter / Pair</th>
+<th align="left">French Sound</th>
+<th align="left">Example</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>r</strong></td>
+<td align="left"><code>/ʁ/</code> <em>(soft throat friction)</em></td>
+<td align="left"><span lang="fr">rouge</span>, <span lang="fr">merci</span></td>
+<td align="left"><code>/ʁuʒ/</code>, <code>/mɛʁ.si/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>j</strong> (and <strong>g</strong> before <code>e, i, y</code>)</td>
+<td align="left"><code>/ʒ/</code> <em>(zh, like “s” in “measure”)</em></td>
+<td align="left"><span lang="fr">jour</span>, <span lang="fr">gens</span></td>
+<td align="left"><code>/ʒuʁ/</code>, <code>/ʒɑ̃/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>ch</strong></td>
+<td align="left"><code>/ʃ/</code> <em>(sh)</em></td>
+<td align="left"><span lang="fr">chat</span>, <span lang="fr">chaud</span></td>
+<td align="left"><code>/ʃa/</code>, <code>/ʃo/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>gn</strong></td>
+<td align="left"><code>/ɲ/</code> <em>(ny, like “canyon”)</em></td>
+<td align="left"><span lang="fr">montagne</span></td>
+<td align="left"><code>/mɔ̃.taɲ/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>qu</strong></td>
+<td align="left"><code>/k/</code> <em>(hard k; <code>u</code> is silent)</em></td>
+<td align="left"><span lang="fr">quatre</span>, <span lang="fr">quinze</span></td>
+<td align="left"><code>/katʁ/</code>, <code>/kɛ̃z/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>h</strong></td>
+<td align="left">Always silent</td>
+<td align="left"><span lang="fr">hôtel</span>, <span lang="fr">huit</span></td>
+<td align="left"><code>/o.tɛl/</code>, <code>/ɥit/</code></td>
+</tr>
+<tr>
+<td align="left"><strong>Final <code>s, t, d, x, z, p</code></strong></td>
+<td align="left">Usually silent at word end</td>
+<td align="left"><span lang="fr">trois</span>, <span lang="fr">deux</span>, <span lang="fr">vingt</span></td>
+<td align="left"><code>/tʁwa/</code>, <code>/dø/</code>, <code>/vɛ̃/</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="quick-tips-for-english-speakers">Quick Tips for English Speakers</h2>
+<ul>
+<li><strong>G vs. J:</strong> In French, <strong>G</strong> is pronounced <em>zhay</em> (<code>/ʒe/</code>) and <strong>J</strong> is pronounced <em>zhee</em> (<code>/ʒi/</code>)—the reverse of English!</li>
+<li><strong>E vs. É:</strong> Plain <code>e</code> in the alphabet is <code>/ə/</code> (<em>uh</em>), while <code>é</code> (<em>accent aigu</em>) sounds like <em>ay</em> in <em>say</em>.</li>
+<li><strong>U (<code>/y/</code>):</strong> Round your lips as if saying <em>“oo”</em>, then try to say <em>“ee”</em>—that gives the French <code>u</code>.</li>
+<li><strong>H (<code>h muet</code> / <code>h aspiré</code>):</strong> The letter <code>h</code> is always silent in French (<em>hôtel</em> = <em>oh-tel</em>).</li>
+</ul>  </article> </main> </div> <dialog id="site-search-modal" class="search-modal" aria-label="Search lessons"> <div class="search-modal__header"> <svg class="search-modal__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="site-search-input" class="search-modal__input" placeholder="Search this page or all lessons..." aria-label="Search this page or all lessons"> <button type="button" id="site-search-close" class="icon-btn" aria-label="Close search">
+✕
+</button> </div> <div id="site-search-results" class="search-modal__results"></div> </dialog> <script>(function(){const baseUrl = "/french_lesson";
+
+      window.__FRENCH_LESSON_BASE__ = baseUrl;
+    })();</script> <script type="module" src="/french_lesson/_astro/LessonLayout.astro_astro_type_script_index_0_lang.WFJnjKwh.js"></script> </body> </html>

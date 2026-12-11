@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Questions (What, When, Who) — French Lessons</title><script>
+      (() => {
+        const saved = localStorage.getItem('french_lesson_theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+
+        const collapsed = localStorage.getItem('french_lesson_sidebar_collapsed') === 'true';
+        document.documentElement.dataset.sidebarCollapsed = collapsed ? 'true' : 'false';
+      })();
+    </script><link rel="stylesheet" href="/french_lesson/_astro/_slug_.Bdc5nPOK.css"></head> <body> <div class="layout-shell"> <aside class="sidebar" id="lesson-sidebar"> <div class="sidebar__brand"> <a href="/french_lesson/" class="sidebar__title">🇫🇷 French Lessons</a> <div class="sidebar__actions"> <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+🌓
+</button> <button type="button" class="icon-btn" id="sidebar-collapse" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m16 15-3-3 3-3"></path> </svg> </button> </div> </div> <div class="sidebar-search"> <svg class="sidebar-search__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="sidebar-search" class="sidebar-search__input" placeholder="Filter lessons..." aria-label="Filter sidebar lessons"> <button type="button" id="sidebar-search-clear" class="sidebar-search__clear" aria-label="Clear sidebar filter" hidden>
+×
+</button> </div> <nav aria-label="Lesson navigation"> <div class="nav-group"> <p class="nav-group__label">Vocabulary</p> <ul class="nav-list"> <li> <a href="/french_lesson/vocabulary/alphabets" class="nav-link"> Alphabets (A–Z) </a> </li><li> <a href="/french_lesson/vocabulary/numbers" class="nav-link"> Numbers (0–99) </a> </li><li> <a href="/french_lesson/vocabulary/dates" class="nav-link"> Dates &amp; Time </a> </li><li> <a href="/french_lesson/vocabulary/dates2" class="nav-link"> Dates &amp; Time (Unified) </a> </li><li> <a href="/french_lesson/vocabulary/questions" class="nav-link is-active"> Questions (What, When, Who) </a> </li><li> <a href="/french_lesson/vocabulary/greetings" class="nav-link"> Greetings </a> </li><li> <a href="/french_lesson/vocabulary/conversations" class="nav-link"> Conversations </a> </li><li> <a href="/french_lesson/vocabulary/professions" class="nav-link"> Professions </a> </li><li> <a href="/french_lesson/vocabulary/preferences" class="nav-link"> Preferences </a> </li> </ul> </div> <div class="nav-group" style="margin-top: 1rem;"> <p class="nav-group__label">Grammar</p> <ul class="nav-list"> <li> <a href="/french_lesson/grammar/articles-and-pronouns" class="nav-link"> Articles &amp; Pronouns </a> </li><li> <a href="/french_lesson/grammar/phonics" class="nav-link"> Phonics &amp; Accents </a> </li><li> <a href="/french_lesson/grammar/pronunciation" class="nav-link"> Pronunciation Guide </a> </li> </ul> </div> <p id="sidebar-search-empty" class="sidebar-search__empty" hidden>
+No matching lessons
+</p> </nav> </aside> <main class="main-content"> <header class="lesson-header"> <div class="lesson-header__left"> <button type="button" class="btn icon-btn sidebar-expand-btn" id="sidebar-expand" aria-label="Expand sidebar" aria-expanded="false" title="Expand sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m14 9 3 3-3 3"></path> </svg> </button> <h1 style="margin: 0;">Questions (What, When, Who)</h1> </div> <div class="lesson-actions"> <button type="button" class="btn site-search-btn" id="site-search-open" aria-label="Search site and page" title="Search lessons and this page (Ctrl+K)"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <span>Search</span> <kbd class="search-kbd">⌘K</kbd> </button> <a href="/french_lesson/anki/vocabulary/questions.csv" download class="btn btn--primary">
+⬇ Download Anki CSV (18)
+</a> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="Z1vRut4" component-url="/french_lesson/_astro/AuthButton.CdZiAUaK.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;baseUrl&quot;:[0,&quot;/french_lesson&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;AuthButton&quot;,&quot;value&quot;:true}"></astro-island> </div> </header> <astro-island uid="Piiaq" component-url="/french_lesson/_astro/FlashcardDeck.RQKT61bq.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;cards&quot;:[1,[[0,{&quot;id&quot;:[0,&quot;quel-est-0&quot;],&quot;french&quot;:[0,&quot;Quel est… ?&quot;],&quot;phonics&quot;:[0,&quot;/kɛl ɛ/ (kel eh)&quot;],&quot;meaning&quot;:[0,&quot;What is…? (masculine)&quot;],&quot;extra&quot;:[0,&quot;Used before masculine nouns (quel jour, quel métier).&quot;]}],[0,{&quot;id&quot;:[0,&quot;quelle-est-1&quot;],&quot;french&quot;:[0,&quot;Quelle est… ?&quot;],&quot;phonics&quot;:[0,&quot;/kɛl ɛ/ (kel eh)&quot;],&quot;meaning&quot;:[0,&quot;What is…? (feminine)&quot;],&quot;extra&quot;:[0,&quot;Used before feminine nouns (quelle couleur, quelle profession).&quot;]}],[0,{&quot;id&quot;:[0,&quot;qu-est-ce-que-c-est-2&quot;],&quot;french&quot;:[0,&quot;Qu&#39;est-ce que c&#39;est ?&quot;],&quot;phonics&quot;:[0,&quot;/kɛs.kə sɛ/ (kes-kuh seh)&quot;],&quot;meaning&quot;:[0,&quot;What is…? (defining / general)&quot;],&quot;extra&quot;:[0,&quot;Literally \&quot;What is this that it is?\&quot; (What is it / that?).&quot;]}],[0,{&quot;id&quot;:[0,&quot;quand-est-3&quot;],&quot;french&quot;:[0,&quot;Quand est… ?&quot;],&quot;phonics&quot;:[0,&quot;/kɑ̃.t‿ɛ/ (kahn-teh)&quot;],&quot;meaning&quot;:[0,&quot;When is…?&quot;],&quot;extra&quot;:[0,&quot;The silent d links as a t sound before est.&quot;]}],[0,{&quot;id&quot;:[0,&quot;qui-est-4&quot;],&quot;french&quot;:[0,&quot;Qui est… ?&quot;],&quot;phonics&quot;:[0,&quot;/ki ɛ/ (kee eh)&quot;],&quot;meaning&quot;:[0,&quot;Who is…?&quot;],&quot;extra&quot;:[0,&quot;Used for people (Qui est-ce ? = \&quot;Who is it?\&quot;).&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-rouge-5&quot;],&quot;french&quot;:[0,&quot;le rouge&quot;],&quot;phonics&quot;:[0,&quot;/lə ʁuʒ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-bleu-6&quot;],&quot;french&quot;:[0,&quot;le bleu&quot;],&quot;phonics&quot;:[0,&quot;/lə blø/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vert-7&quot;],&quot;french&quot;:[0,&quot;le vert&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-noir-8&quot;],&quot;french&quot;:[0,&quot;le noir&quot;],&quot;phonics&quot;:[0,&quot;/lə nwaʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-blanc-9&quot;],&quot;french&quot;:[0,&quot;le blanc&quot;],&quot;phonics&quot;:[0,&quot;/lə blɑ̃/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quand-est-ton-anniversaire-10&quot;],&quot;french&quot;:[0,&quot;Quand est ton anniversaire ?&quot;],&quot;phonics&quot;:[0,&quot;/kɑ̃.t‿ɛ tɔ̃.n‿a.ni.vɛʁ.sɛʁ/&quot;],&quot;meaning&quot;:[0,&quot;When is your birthday?&quot;]}],[0,{&quot;id&quot;:[0,&quot;quand-est-la-reunion-11&quot;],&quot;french&quot;:[0,&quot;Quand est la réunion ?&quot;],&quot;phonics&quot;:[0,&quot;/kɑ̃.t‿ɛ la ʁe.y.njɔ̃/&quot;],&quot;meaning&quot;:[0,&quot;When is the meeting?&quot;]}],[0,{&quot;id&quot;:[0,&quot;c-est-quand-12&quot;],&quot;french&quot;:[0,&quot;C&#39;est quand ?&quot;],&quot;phonics&quot;:[0,&quot;/sɛ kɑ̃/&quot;],&quot;meaning&quot;:[0,&quot;When is it?&quot;]}],[0,{&quot;id&quot;:[0,&quot;c-est-le-quatorze-mai-13&quot;],&quot;french&quot;:[0,&quot;C&#39;est le quatorze mai.&quot;],&quot;phonics&quot;:[0,&quot;/sɛ lə ka.tɔʁz mɛ/&quot;],&quot;meaning&quot;:[0,&quot;It is on May 14th.&quot;]}],[0,{&quot;id&quot;:[0,&quot;qui-est-ce-14&quot;],&quot;french&quot;:[0,&quot;Qui est-ce ?&quot;],&quot;phonics&quot;:[0,&quot;/ki ɛs/&quot;],&quot;meaning&quot;:[0,&quot;Who is it?&quot;]}],[0,{&quot;id&quot;:[0,&quot;c-est-qui-15&quot;],&quot;french&quot;:[0,&quot;C&#39;est qui ?&quot;],&quot;phonics&quot;:[0,&quot;/sɛ ki/&quot;],&quot;meaning&quot;:[0,&quot;Who is that?&quot;]}],[0,{&quot;id&quot;:[0,&quot;qui-est-ton-professeur-16&quot;],&quot;french&quot;:[0,&quot;Qui est ton professeur ?&quot;],&quot;phonics&quot;:[0,&quot;/ki ɛ tɔ̃ pʁɔ.fe.sœʁ/&quot;],&quot;meaning&quot;:[0,&quot;Who is your teacher?&quot;]}],[0,{&quot;id&quot;:[0,&quot;c-est-mon-ami-17&quot;],&quot;french&quot;:[0,&quot;C&#39;est mon ami.&quot;],&quot;phonics&quot;:[0,&quot;/sɛ mɔ̃.n‿a.mi/&quot;],&quot;meaning&quot;:[0,&quot;He is my friend.&quot;]}]]],&quot;lessonId&quot;:[0,&quot;vocabulary/questions&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;FlashcardDeck&quot;,&quot;value&quot;:true}" await-children><section class="fc-deck" aria-label="Interactive Flashcards"><div class="fc-deck__top"><strong>Flashcards (1 / 18)</strong><div class="fc-deck__stats"><span>Mastered: 0 / 18 (0%)</span><button type="button" class="btn">Filter: Unmastered</button><button type="button" class="btn">Shuffle</button></div></div><div class="fc-progress" aria-label="Mastery 0%"><div class="fc-progress__bar" style="width:0%;"></div></div><div class="fc-card" role="button" tabindex="0"><div class="fc-card__french"><span>Quel est… ?</span><button type="button" class="fc-card__tts" title="Listen: Quel est… ?" aria-label="Pronounce Quel est… ? in French">🔊</button></div><div class="fc-card__hint">Click card (or press Space) to reveal phonics &amp; meaning</div></div><div class="fc-controls"><div class="fc-controls__group"><button type="button" class="btn">← Prev</button><button type="button" class="btn">Next →</button></div><div class="fc-controls__group"><button type="button" class="btn fc-btn-learning">Still Learning</button><button type="button" class="btn fc-btn-mastered">✓ Mastered</button></div></div><div class="fc-sync"><span>Progress: saved locally</span><label>Sync ID: <input type="text" class="fc-sync__input" placeholder="optional username" value/></label></div></section><!--astro:end--></astro-island> <article class="lesson-body">  <p>Click any <code>🔊</code> icon below to hear the French pronunciation.</p>
+<h2 id="1-core-question-words">1. Core Question Words</h2>
+<table>
+<thead>
+<tr>
+<th align="left">English</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+<th align="left">Grammar Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>What is…?</strong> <em>(masculine)</em></td>
+<td align="left"><span lang="fr">Quel est… ?</span></td>
+<td align="left"><code>/kɛl ɛ/</code> (kel eh)</td>
+<td align="left">Used before masculine nouns (<em>quel jour</em>, <em>quel métier</em>).</td>
+</tr>
+<tr>
+<td align="left"><strong>What is…?</strong> <em>(feminine)</em></td>
+<td align="left"><span lang="fr">Quelle est… ?</span></td>
+<td align="left"><code>/kɛl ɛ/</code> (kel eh)</td>
+<td align="left">Used before feminine nouns (<em>quelle couleur</em>, <em>quelle profession</em>).</td>
+</tr>
+<tr>
+<td align="left"><strong>What is…?</strong> <em>(defining / general)</em></td>
+<td align="left"><span lang="fr">Qu’est-ce que c’est ?</span></td>
+<td align="left"><code>/kɛs.kə sɛ/</code> (kes-kuh seh)</td>
+<td align="left">Literally “What is this that it is?” (<em>What is it / that?</em>).</td>
+</tr>
+<tr>
+<td align="left"><strong>When is…?</strong></td>
+<td align="left"><span lang="fr">Quand est… ?</span></td>
+<td align="left"><code>/kɑ̃.t‿ɛ/</code> (kahn-teh)</td>
+<td align="left">The silent <code>d</code> links as a <code>t</code> sound before <em>est</em>.</td>
+</tr>
+<tr>
+<td align="left"><strong>Who is…?</strong></td>
+<td align="left"><span lang="fr">Qui est… ?</span></td>
+<td align="left"><code>/ki ɛ/</code> (kee eh)</td>
+<td align="left">Used for people (<em>Qui est-ce ?</em> = “Who is it?”).</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="2-what-is-examples">2. “What is…?” Examples</h2>
+<h3 id="preferred-color">Preferred Color</h3>
+<ul>
+<li><strong>Question (informal):</strong> <span lang="fr">Quelle est ta couleur préférée ?</span> — <em>What is your favorite color?</em></li>
+<li><strong>Question (formal):</strong> <span lang="fr">Quelle est votre couleur préférée ?</span> — <em>What is your favorite color?</em></li>
+<li><strong>Answer:</strong> <span lang="fr">Ma couleur préférée, c’est le rouge.</span> — <em>My favorite color is red.</em></li>
+</ul>
+<blockquote>
+<p><strong>Grammar tip:</strong> <code>couleur</code> (<em>color</em>) is feminine, so use <strong>Quelle</strong>, <strong>ta/ma</strong>, and <strong>préférée</strong> (with an extra <code>-e</code>). Colors used as nouns take <strong>le</strong> (<em>le rouge</em>, <em>le bleu</em>).</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th align="left">Color</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Red</td>
+<td align="left"><span lang="fr">le rouge</span></td>
+<td align="left"><code>/lə ʁuʒ/</code></td>
+</tr>
+<tr>
+<td align="left">Blue</td>
+<td align="left"><span lang="fr">le bleu</span></td>
+<td align="left"><code>/lə blø/</code></td>
+</tr>
+<tr>
+<td align="left">Green</td>
+<td align="left"><span lang="fr">le vert</span></td>
+<td align="left"><code>/lə vɛʁ/</code></td>
+</tr>
+<tr>
+<td align="left">Black</td>
+<td align="left"><span lang="fr">le noir</span></td>
+<td align="left"><code>/lə nwaʁ/</code></td>
+</tr>
+<tr>
+<td align="left">White</td>
+<td align="left"><span lang="fr">le blanc</span></td>
+<td align="left"><code>/lə blɑ̃/</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="profession">Profession</h3>
+<ul>
+<li><strong>Question (informal):</strong> <span lang="fr">Quelle est ta profession ?</span> — <em>What is your profession?</em></li>
+<li><strong>Question (formal):</strong> <span lang="fr">Quelle est votre profession ?</span> — <em>What is your profession?</em></li>
+<li><strong>Everyday alternative:</strong> <span lang="fr">Quel est ton métier ?</span> — <em>What is your job?</em></li>
+<li><strong>Answer:</strong> <span lang="fr">Je suis ingénieur.</span> — <em>I am an engineer.</em></li>
+<li><strong>Full-noun answer:</strong> <span lang="fr">Ma profession est ingénieur.</span> — <em>My profession is engineer.</em></li>
+</ul>
+<blockquote>
+<p><strong>Grammar tip:</strong> After <span lang="fr">Je suis</span>, French <strong>drops</strong> the article (<em>un/le</em>): say <strong>Je suis ingénieur</strong>, not <em>Je suis un ingénieur</em>.</p>
+</blockquote>
+<hr>
+<h2 id="3-when-is-examples">3. “When is…?” Examples</h2>
+<table>
+<thead>
+<tr>
+<th align="left">English</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">When is your birthday?</td>
+<td align="left"><span lang="fr">Quand est ton anniversaire ?</span></td>
+<td align="left"><code>/kɑ̃.t‿ɛ tɔ̃.n‿a.ni.vɛʁ.sɛʁ/</code></td>
+</tr>
+<tr>
+<td align="left">When is the meeting?</td>
+<td align="left"><span lang="fr">Quand est la réunion ?</span></td>
+<td align="left"><code>/kɑ̃.t‿ɛ la ʁe.y.njɔ̃/</code></td>
+</tr>
+<tr>
+<td align="left">When is it?</td>
+<td align="left"><span lang="fr">C’est quand ?</span></td>
+<td align="left"><code>/sɛ kɑ̃/</code></td>
+</tr>
+<tr>
+<td align="left">It is on May 14th.</td>
+<td align="left"><span lang="fr">C’est le quatorze mai.</span></td>
+<td align="left"><code>/sɛ lə ka.tɔʁz mɛ/</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="4-who-is-examples">4. “Who is…?” Examples</h2>
+<table>
+<thead>
+<tr>
+<th align="left">English</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Who is it?</td>
+<td align="left"><span lang="fr">Qui est-ce ?</span></td>
+<td align="left"><code>/ki ɛs/</code></td>
+</tr>
+<tr>
+<td align="left">Who is that?</td>
+<td align="left"><span lang="fr">C’est qui ?</span></td>
+<td align="left"><code>/sɛ ki/</code></td>
+</tr>
+<tr>
+<td align="left">Who is your teacher?</td>
+<td align="left"><span lang="fr">Qui est ton professeur ?</span></td>
+<td align="left"><code>/ki ɛ tɔ̃ pʁɔ.fe.sœʁ/</code></td>
+</tr>
+<tr>
+<td align="left">He is my friend.</td>
+<td align="left"><span lang="fr">C’est mon ami.</span></td>
+<td align="left"><code>/sɛ mɔ̃.n‿a.mi/</code></td>
+</tr>
+</tbody>
+</table>  </article> </main> </div> <dialog id="site-search-modal" class="search-modal" aria-label="Search lessons"> <div class="search-modal__header"> <svg class="search-modal__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="site-search-input" class="search-modal__input" placeholder="Search this page or all lessons..." aria-label="Search this page or all lessons"> <button type="button" id="site-search-close" class="icon-btn" aria-label="Close search">
+✕
+</button> </div> <div id="site-search-results" class="search-modal__results"></div> </dialog> <script>(function(){const baseUrl = "/french_lesson";
+
+      window.__FRENCH_LESSON_BASE__ = baseUrl;
+    })();</script> <script type="module" src="/french_lesson/_astro/LessonLayout.astro_astro_type_script_index_0_lang.WFJnjKwh.js"></script> </body> </html>

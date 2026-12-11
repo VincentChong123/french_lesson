@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Dates &amp; Time — French Lessons</title><script>
+      (() => {
+        const saved = localStorage.getItem('french_lesson_theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+
+        const collapsed = localStorage.getItem('french_lesson_sidebar_collapsed') === 'true';
+        document.documentElement.dataset.sidebarCollapsed = collapsed ? 'true' : 'false';
+      })();
+    </script><link rel="stylesheet" href="/french_lesson/_astro/_slug_.Bdc5nPOK.css"></head> <body> <div class="layout-shell"> <aside class="sidebar" id="lesson-sidebar"> <div class="sidebar__brand"> <a href="/french_lesson/" class="sidebar__title">🇫🇷 French Lessons</a> <div class="sidebar__actions"> <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+🌓
+</button> <button type="button" class="icon-btn" id="sidebar-collapse" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m16 15-3-3 3-3"></path> </svg> </button> </div> </div> <div class="sidebar-search"> <svg class="sidebar-search__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="sidebar-search" class="sidebar-search__input" placeholder="Filter lessons..." aria-label="Filter sidebar lessons"> <button type="button" id="sidebar-search-clear" class="sidebar-search__clear" aria-label="Clear sidebar filter" hidden>
+×
+</button> </div> <nav aria-label="Lesson navigation"> <div class="nav-group"> <p class="nav-group__label">Vocabulary</p> <ul class="nav-list"> <li> <a href="/french_lesson/vocabulary/alphabets" class="nav-link"> Alphabets (A–Z) </a> </li><li> <a href="/french_lesson/vocabulary/numbers" class="nav-link"> Numbers (0–99) </a> </li><li> <a href="/french_lesson/vocabulary/dates" class="nav-link is-active"> Dates &amp; Time </a> </li><li> <a href="/french_lesson/vocabulary/dates2" class="nav-link"> Dates &amp; Time (Unified) </a> </li><li> <a href="/french_lesson/vocabulary/questions" class="nav-link"> Questions (What, When, Who) </a> </li><li> <a href="/french_lesson/vocabulary/greetings" class="nav-link"> Greetings </a> </li><li> <a href="/french_lesson/vocabulary/conversations" class="nav-link"> Conversations </a> </li><li> <a href="/french_lesson/vocabulary/professions" class="nav-link"> Professions </a> </li><li> <a href="/french_lesson/vocabulary/preferences" class="nav-link"> Preferences </a> </li> </ul> </div> <div class="nav-group" style="margin-top: 1rem;"> <p class="nav-group__label">Grammar</p> <ul class="nav-list"> <li> <a href="/french_lesson/grammar/articles-and-pronouns" class="nav-link"> Articles &amp; Pronouns </a> </li><li> <a href="/french_lesson/grammar/phonics" class="nav-link"> Phonics &amp; Accents </a> </li><li> <a href="/french_lesson/grammar/pronunciation" class="nav-link"> Pronunciation Guide </a> </li> </ul> </div> <p id="sidebar-search-empty" class="sidebar-search__empty" hidden>
+No matching lessons
+</p> </nav> </aside> <main class="main-content"> <header class="lesson-header"> <div class="lesson-header__left"> <button type="button" class="btn icon-btn sidebar-expand-btn" id="sidebar-expand" aria-label="Expand sidebar" aria-expanded="false" title="Expand sidebar"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="3" width="18" height="18" rx="2"></rect> <path d="M9 3v18"></path> <path d="m14 9 3 3-3 3"></path> </svg> </button> <h1 style="margin: 0;">Dates &amp; Time</h1> </div> <div class="lesson-actions"> <button type="button" class="btn site-search-btn" id="site-search-open" aria-label="Search site and page" title="Search lessons and this page (Ctrl+K)"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <span>Search</span> <kbd class="search-kbd">⌘K</kbd> </button> <a href="/french_lesson/anki/vocabulary/dates.csv" download class="btn btn--primary">
+⬇ Download Anki CSV (87)
+</a> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="Z1vRut4" component-url="/french_lesson/_astro/AuthButton.CdZiAUaK.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;baseUrl&quot;:[0,&quot;/french_lesson&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;AuthButton&quot;,&quot;value&quot;:true}"></astro-island> </div> </header> <astro-island uid="1dcmH3" component-url="/french_lesson/_astro/FlashcardDeck.RQKT61bq.js" component-export="default" renderer-url="/french_lesson/_astro/client.CAACFudu.js" props="{&quot;cards&quot;:[1,[[0,{&quot;id&quot;:[0,&quot;janvier-0&quot;],&quot;french&quot;:[0,&quot;janvier&quot;],&quot;phonics&quot;:[0,&quot;/ʒɑ̃.vje/ (zhahn-vyay)&quot;],&quot;meaning&quot;:[0,&quot;January&quot;]}],[0,{&quot;id&quot;:[0,&quot;fevrier-1&quot;],&quot;french&quot;:[0,&quot;février&quot;],&quot;phonics&quot;:[0,&quot;/fe.vʁi.je/ (fay-vree-yay)&quot;],&quot;meaning&quot;:[0,&quot;February&quot;]}],[0,{&quot;id&quot;:[0,&quot;mars-2&quot;],&quot;french&quot;:[0,&quot;mars&quot;],&quot;phonics&quot;:[0,&quot;/maʁs/ (mahrs)&quot;],&quot;meaning&quot;:[0,&quot;March&quot;]}],[0,{&quot;id&quot;:[0,&quot;avril-3&quot;],&quot;french&quot;:[0,&quot;avril&quot;],&quot;phonics&quot;:[0,&quot;/a.vʁil/ (ah-vreel)&quot;],&quot;meaning&quot;:[0,&quot;April&quot;]}],[0,{&quot;id&quot;:[0,&quot;mai-4&quot;],&quot;french&quot;:[0,&quot;mai&quot;],&quot;phonics&quot;:[0,&quot;/mɛ/ (meh)&quot;],&quot;meaning&quot;:[0,&quot;May&quot;]}],[0,{&quot;id&quot;:[0,&quot;juin-5&quot;],&quot;french&quot;:[0,&quot;juin&quot;],&quot;phonics&quot;:[0,&quot;/ʒɥɛ̃/ (zhwan)&quot;],&quot;meaning&quot;:[0,&quot;June&quot;]}],[0,{&quot;id&quot;:[0,&quot;juillet-6&quot;],&quot;french&quot;:[0,&quot;juillet&quot;],&quot;phonics&quot;:[0,&quot;/ʒɥi.jɛ/ (zhwee-yeh)&quot;],&quot;meaning&quot;:[0,&quot;July&quot;]}],[0,{&quot;id&quot;:[0,&quot;aout-7&quot;],&quot;french&quot;:[0,&quot;août&quot;],&quot;phonics&quot;:[0,&quot;/ut/ (oot) or /u/ (oo)&quot;],&quot;meaning&quot;:[0,&quot;August&quot;]}],[0,{&quot;id&quot;:[0,&quot;septembre-8&quot;],&quot;french&quot;:[0,&quot;septembre&quot;],&quot;phonics&quot;:[0,&quot;/sɛp.tɑ̃bʁ/ (sep-tahm-bruh)&quot;],&quot;meaning&quot;:[0,&quot;September&quot;]}],[0,{&quot;id&quot;:[0,&quot;octobre-9&quot;],&quot;french&quot;:[0,&quot;octobre&quot;],&quot;phonics&quot;:[0,&quot;/ɔk.tɔbʁ/ (ok-toh-bruh)&quot;],&quot;meaning&quot;:[0,&quot;October&quot;]}],[0,{&quot;id&quot;:[0,&quot;novembre-10&quot;],&quot;french&quot;:[0,&quot;novembre&quot;],&quot;phonics&quot;:[0,&quot;/nɔ.vɑ̃bʁ/ (noh-vahm-bruh)&quot;],&quot;meaning&quot;:[0,&quot;November&quot;]}],[0,{&quot;id&quot;:[0,&quot;decembre-11&quot;],&quot;french&quot;:[0,&quot;décembre&quot;],&quot;phonics&quot;:[0,&quot;/de.sɑ̃bʁ/ (day-sahm-bruh)&quot;],&quot;meaning&quot;:[0,&quot;December&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-premier-12&quot;],&quot;french&quot;:[0,&quot;le premier&quot;],&quot;phonics&quot;:[0,&quot;/lə pʁə.mje/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-deux-13&quot;],&quot;french&quot;:[0,&quot;le deux&quot;],&quot;phonics&quot;:[0,&quot;/lə dø/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-trois-14&quot;],&quot;french&quot;:[0,&quot;le trois&quot;],&quot;phonics&quot;:[0,&quot;/lə tʁwa/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-quatre-15&quot;],&quot;french&quot;:[0,&quot;le quatre&quot;],&quot;phonics&quot;:[0,&quot;/lə katʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-cinq-16&quot;],&quot;french&quot;:[0,&quot;le cinq&quot;],&quot;phonics&quot;:[0,&quot;/lə sɛ̃k/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-six-17&quot;],&quot;french&quot;:[0,&quot;le six&quot;],&quot;phonics&quot;:[0,&quot;/lə sis/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-sept-18&quot;],&quot;french&quot;:[0,&quot;le sept&quot;],&quot;phonics&quot;:[0,&quot;/lə sɛt/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-huit-19&quot;],&quot;french&quot;:[0,&quot;le huit&quot;],&quot;phonics&quot;:[0,&quot;/lə ɥit/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-neuf-20&quot;],&quot;french&quot;:[0,&quot;le neuf&quot;],&quot;phonics&quot;:[0,&quot;/lə nœf/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-dix-21&quot;],&quot;french&quot;:[0,&quot;le dix&quot;],&quot;phonics&quot;:[0,&quot;/lə dis/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-onze-22&quot;],&quot;french&quot;:[0,&quot;le onze&quot;],&quot;phonics&quot;:[0,&quot;/lə ɔ̃z/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-douze-23&quot;],&quot;french&quot;:[0,&quot;le douze&quot;],&quot;phonics&quot;:[0,&quot;/lə duz/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-treize-24&quot;],&quot;french&quot;:[0,&quot;le treize&quot;],&quot;phonics&quot;:[0,&quot;/lə tʁɛz/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-quatorze-25&quot;],&quot;french&quot;:[0,&quot;le quatorze&quot;],&quot;phonics&quot;:[0,&quot;/lə ka.tɔʁz/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-quinze-26&quot;],&quot;french&quot;:[0,&quot;le quinze&quot;],&quot;phonics&quot;:[0,&quot;/lə kɛ̃z/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-seize-27&quot;],&quot;french&quot;:[0,&quot;le seize&quot;],&quot;phonics&quot;:[0,&quot;/lə sɛz/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-dix-sept-28&quot;],&quot;french&quot;:[0,&quot;le dix-sept&quot;],&quot;phonics&quot;:[0,&quot;/lə dis.sɛt/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-dix-huit-29&quot;],&quot;french&quot;:[0,&quot;le dix-huit&quot;],&quot;phonics&quot;:[0,&quot;/lə diz.ɥit/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-dix-neuf-30&quot;],&quot;french&quot;:[0,&quot;le dix-neuf&quot;],&quot;phonics&quot;:[0,&quot;/lə diz.nœf/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-31&quot;],&quot;french&quot;:[0,&quot;le vingt&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-et-un-32&quot;],&quot;french&quot;:[0,&quot;le vingt et un&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃.t‿e.œ̃/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-deux-33&quot;],&quot;french&quot;:[0,&quot;le vingt-deux&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.dø/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-trois-34&quot;],&quot;french&quot;:[0,&quot;le vingt-trois&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.tʁwa/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-quatre-35&quot;],&quot;french&quot;:[0,&quot;le vingt-quatre&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.katʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-cinq-36&quot;],&quot;french&quot;:[0,&quot;le vingt-cinq&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.sɛ̃k/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-six-37&quot;],&quot;french&quot;:[0,&quot;le vingt-six&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.sis/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-sept-38&quot;],&quot;french&quot;:[0,&quot;le vingt-sept&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.sɛt/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-huit-39&quot;],&quot;french&quot;:[0,&quot;le vingt-huit&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.ɥit/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-vingt-neuf-40&quot;],&quot;french&quot;:[0,&quot;le vingt-neuf&quot;],&quot;phonics&quot;:[0,&quot;/lə vɛ̃t.nœf/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-trente-41&quot;],&quot;french&quot;:[0,&quot;le trente&quot;],&quot;phonics&quot;:[0,&quot;/lə tʁɑ̃t/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;le-trente-et-un-42&quot;],&quot;french&quot;:[0,&quot;le trente et un&quot;],&quot;phonics&quot;:[0,&quot;/lə tʁɑ̃.t‿e.œ̃/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;minuit-zero-heure-43&quot;],&quot;french&quot;:[0,&quot;minuit / zéro heure&quot;],&quot;phonics&quot;:[0,&quot;/mi.nɥi/ / /ze.ʁo œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;une-heure-44&quot;],&quot;french&quot;:[0,&quot;une heure&quot;],&quot;phonics&quot;:[0,&quot;/y.n‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;deux-heures-45&quot;],&quot;french&quot;:[0,&quot;deux heures&quot;],&quot;phonics&quot;:[0,&quot;/dø.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;trois-heures-46&quot;],&quot;french&quot;:[0,&quot;trois heures&quot;],&quot;phonics&quot;:[0,&quot;/tʁwa.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quatre-heures-47&quot;],&quot;french&quot;:[0,&quot;quatre heures&quot;],&quot;phonics&quot;:[0,&quot;/katʁ.œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;cinq-heures-48&quot;],&quot;french&quot;:[0,&quot;cinq heures&quot;],&quot;phonics&quot;:[0,&quot;/sɛ̃.k‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;six-heures-49&quot;],&quot;french&quot;:[0,&quot;six heures&quot;],&quot;phonics&quot;:[0,&quot;/si.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;sept-heures-50&quot;],&quot;french&quot;:[0,&quot;sept heures&quot;],&quot;phonics&quot;:[0,&quot;/sɛ.t‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;huit-heures-51&quot;],&quot;french&quot;:[0,&quot;huit heures&quot;],&quot;phonics&quot;:[0,&quot;/ɥi.t‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;neuf-heures-52&quot;],&quot;french&quot;:[0,&quot;neuf heures&quot;],&quot;phonics&quot;:[0,&quot;/nœ.v‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-heures-53&quot;],&quot;french&quot;:[0,&quot;dix heures&quot;],&quot;phonics&quot;:[0,&quot;/di.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;onze-heures-54&quot;],&quot;french&quot;:[0,&quot;onze heures&quot;],&quot;phonics&quot;:[0,&quot;/ɔ̃.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;midi-douze-heures-55&quot;],&quot;french&quot;:[0,&quot;midi / douze heures&quot;],&quot;phonics&quot;:[0,&quot;/mi.di/ / /du.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;treize-heures-56&quot;],&quot;french&quot;:[0,&quot;treize heures&quot;],&quot;phonics&quot;:[0,&quot;/tʁɛ.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quatorze-heures-57&quot;],&quot;french&quot;:[0,&quot;quatorze heures&quot;],&quot;phonics&quot;:[0,&quot;/ka.tɔʁ.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quinze-heures-58&quot;],&quot;french&quot;:[0,&quot;quinze heures&quot;],&quot;phonics&quot;:[0,&quot;/kɛ̃.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;seize-heures-59&quot;],&quot;french&quot;:[0,&quot;seize heures&quot;],&quot;phonics&quot;:[0,&quot;/sɛ.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-sept-heures-60&quot;],&quot;french&quot;:[0,&quot;dix-sept heures&quot;],&quot;phonics&quot;:[0,&quot;/dis.sɛ.t‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-huit-heures-61&quot;],&quot;french&quot;:[0,&quot;dix-huit heures&quot;],&quot;phonics&quot;:[0,&quot;/diz.ɥi.t‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-neuf-heures-62&quot;],&quot;french&quot;:[0,&quot;dix-neuf heures&quot;],&quot;phonics&quot;:[0,&quot;/diz.nœ.v‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;vingt-heures-63&quot;],&quot;french&quot;:[0,&quot;vingt heures&quot;],&quot;phonics&quot;:[0,&quot;/vɛ̃.t‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;vingt-et-une-heures-64&quot;],&quot;french&quot;:[0,&quot;vingt et une heures&quot;],&quot;phonics&quot;:[0,&quot;/vɛ̃.t‿e.y.n‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;vingt-deux-heures-65&quot;],&quot;french&quot;:[0,&quot;vingt-deux heures&quot;],&quot;phonics&quot;:[0,&quot;/vɛ̃t.dø.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;vingt-trois-heures-66&quot;],&quot;french&quot;:[0,&quot;vingt-trois heures&quot;],&quot;phonics&quot;:[0,&quot;/vɛ̃t.tʁwa.z‿œʁ/&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;une-67&quot;],&quot;french&quot;:[0,&quot;une&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;deux-68&quot;],&quot;french&quot;:[0,&quot;deux&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;trois-69&quot;],&quot;french&quot;:[0,&quot;trois&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quatre-70&quot;],&quot;french&quot;:[0,&quot;quatre&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;cinq-71&quot;],&quot;french&quot;:[0,&quot;cinq&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;six-72&quot;],&quot;french&quot;:[0,&quot;six&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;sept-73&quot;],&quot;french&quot;:[0,&quot;sept&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;huit-74&quot;],&quot;french&quot;:[0,&quot;huit&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;neuf-75&quot;],&quot;french&quot;:[0,&quot;neuf&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-76&quot;],&quot;french&quot;:[0,&quot;dix&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;onze-77&quot;],&quot;french&quot;:[0,&quot;onze&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;douze-78&quot;],&quot;french&quot;:[0,&quot;douze&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;treize-79&quot;],&quot;french&quot;:[0,&quot;treize&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quatorze-80&quot;],&quot;french&quot;:[0,&quot;quatorze&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;quinze-81&quot;],&quot;french&quot;:[0,&quot;quinze&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;seize-82&quot;],&quot;french&quot;:[0,&quot;seize&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-sept-83&quot;],&quot;french&quot;:[0,&quot;dix-sept&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-huit-84&quot;],&quot;french&quot;:[0,&quot;dix-huit&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;dix-neuf-85&quot;],&quot;french&quot;:[0,&quot;dix-neuf&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}],[0,{&quot;id&quot;:[0,&quot;vingt-86&quot;],&quot;french&quot;:[0,&quot;vingt&quot;],&quot;phonics&quot;:[0,&quot;&quot;],&quot;meaning&quot;:[0,&quot;&quot;]}]]],&quot;lessonId&quot;:[0,&quot;vocabulary/dates&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;FlashcardDeck&quot;,&quot;value&quot;:true}" await-children><section class="fc-deck" aria-label="Interactive Flashcards"><div class="fc-deck__top"><strong>Flashcards (1 / 87)</strong><div class="fc-deck__stats"><span>Mastered: 0 / 87 (0%)</span><button type="button" class="btn">Filter: Unmastered</button><button type="button" class="btn">Shuffle</button></div></div><div class="fc-progress" aria-label="Mastery 0%"><div class="fc-progress__bar" style="width:0%;"></div></div><div class="fc-card" role="button" tabindex="0"><div class="fc-card__french"><span>janvier</span><button type="button" class="fc-card__tts" title="Listen: janvier" aria-label="Pronounce janvier in French">🔊</button></div><div class="fc-card__hint">Click card (or press Space) to reveal phonics &amp; meaning</div></div><div class="fc-controls"><div class="fc-controls__group"><button type="button" class="btn">← Prev</button><button type="button" class="btn">Next →</button></div><div class="fc-controls__group"><button type="button" class="btn fc-btn-learning">Still Learning</button><button type="button" class="btn fc-btn-mastered">✓ Mastered</button></div></div><div class="fc-sync"><span>Progress: saved locally</span><label>Sync ID: <input type="text" class="fc-sync__input" placeholder="optional username" value/></label></div></section><!--astro:end--></astro-island> <article class="lesson-body">  <p>Click any <code>🔊</code> icon below to hear the French pronunciation.</p>
+<h2 id="1-months-les-mois">1. Months (Les mois)</h2>
+<p>In French, months are always <strong>lowercase</strong>.</p>
+<table>
+<thead>
+<tr>
+<th align="left">English</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">January</td>
+<td align="left"><span lang="fr">janvier</span></td>
+<td align="left"><code>/ʒɑ̃.vje/</code> (zhahn-vyay)</td>
+</tr>
+<tr>
+<td align="left">February</td>
+<td align="left"><span lang="fr">février</span></td>
+<td align="left"><code>/fe.vʁi.je/</code> (fay-vree-yay)</td>
+</tr>
+<tr>
+<td align="left">March</td>
+<td align="left"><span lang="fr">mars</span></td>
+<td align="left"><code>/maʁs/</code> (mahrs)</td>
+</tr>
+<tr>
+<td align="left">April</td>
+<td align="left"><span lang="fr">avril</span></td>
+<td align="left"><code>/a.vʁil/</code> (ah-vreel)</td>
+</tr>
+<tr>
+<td align="left">May</td>
+<td align="left"><span lang="fr">mai</span></td>
+<td align="left"><code>/mɛ/</code> (meh)</td>
+</tr>
+<tr>
+<td align="left">June</td>
+<td align="left"><span lang="fr">juin</span></td>
+<td align="left"><code>/ʒɥɛ̃/</code> (zhwan)</td>
+</tr>
+<tr>
+<td align="left">July</td>
+<td align="left"><span lang="fr">juillet</span></td>
+<td align="left"><code>/ʒɥi.jɛ/</code> (zhwee-yeh)</td>
+</tr>
+<tr>
+<td align="left">August</td>
+<td align="left"><span lang="fr">août</span></td>
+<td align="left"><code>/ut/</code> (oot) or <code>/u/</code> (oo)</td>
+</tr>
+<tr>
+<td align="left">September</td>
+<td align="left"><span lang="fr">septembre</span></td>
+<td align="left"><code>/sɛp.tɑ̃bʁ/</code> (sep-tahm-bruh)</td>
+</tr>
+<tr>
+<td align="left">October</td>
+<td align="left"><span lang="fr">octobre</span></td>
+<td align="left"><code>/ɔk.tɔbʁ/</code> (ok-toh-bruh)</td>
+</tr>
+<tr>
+<td align="left">November</td>
+<td align="left"><span lang="fr">novembre</span></td>
+<td align="left"><code>/nɔ.vɑ̃bʁ/</code> (noh-vahm-bruh)</td>
+</tr>
+<tr>
+<td align="left">December</td>
+<td align="left"><span lang="fr">décembre</span></td>
+<td align="left"><code>/de.sɑ̃bʁ/</code> (day-sahm-bruh)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="2-dates-of-the-month-1st--31st">2. Dates of the Month (1st – 31st)</h2>
+<p>Only the <strong>1st</strong> uses an ordinal (<span lang="fr">le premier</span>). Days <strong>2–31</strong> use regular cardinal numbers. Note: <span lang="fr">le huit</span> and <span lang="fr">le onze</span> never contract to <em>l’</em>.</p>
+<table>
+<thead>
+<tr>
+<th align="center">Date</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1st</td>
+<td align="left"><span lang="fr">le premier</span></td>
+<td align="left"><code>/lə pʁə.mje/</code></td>
+</tr>
+<tr>
+<td align="center">2nd</td>
+<td align="left"><span lang="fr">le deux</span></td>
+<td align="left"><code>/lə dø/</code></td>
+</tr>
+<tr>
+<td align="center">3rd</td>
+<td align="left"><span lang="fr">le trois</span></td>
+<td align="left"><code>/lə tʁwa/</code></td>
+</tr>
+<tr>
+<td align="center">4th</td>
+<td align="left"><span lang="fr">le quatre</span></td>
+<td align="left"><code>/lə katʁ/</code></td>
+</tr>
+<tr>
+<td align="center">5th</td>
+<td align="left"><span lang="fr">le cinq</span></td>
+<td align="left"><code>/lə sɛ̃k/</code></td>
+</tr>
+<tr>
+<td align="center">6th</td>
+<td align="left"><span lang="fr">le six</span></td>
+<td align="left"><code>/lə sis/</code></td>
+</tr>
+<tr>
+<td align="center">7th</td>
+<td align="left"><span lang="fr">le sept</span></td>
+<td align="left"><code>/lə sɛt/</code></td>
+</tr>
+<tr>
+<td align="center">8th</td>
+<td align="left"><span lang="fr">le huit</span></td>
+<td align="left"><code>/lə ɥit/</code></td>
+</tr>
+<tr>
+<td align="center">9th</td>
+<td align="left"><span lang="fr">le neuf</span></td>
+<td align="left"><code>/lə nœf/</code></td>
+</tr>
+<tr>
+<td align="center">10th</td>
+<td align="left"><span lang="fr">le dix</span></td>
+<td align="left"><code>/lə dis/</code></td>
+</tr>
+<tr>
+<td align="center">11th</td>
+<td align="left"><span lang="fr">le onze</span></td>
+<td align="left"><code>/lə ɔ̃z/</code></td>
+</tr>
+<tr>
+<td align="center">12th</td>
+<td align="left"><span lang="fr">le douze</span></td>
+<td align="left"><code>/lə duz/</code></td>
+</tr>
+<tr>
+<td align="center">13th</td>
+<td align="left"><span lang="fr">le treize</span></td>
+<td align="left"><code>/lə tʁɛz/</code></td>
+</tr>
+<tr>
+<td align="center">14th</td>
+<td align="left"><span lang="fr">le quatorze</span></td>
+<td align="left"><code>/lə ka.tɔʁz/</code></td>
+</tr>
+<tr>
+<td align="center">15th</td>
+<td align="left"><span lang="fr">le quinze</span></td>
+<td align="left"><code>/lə kɛ̃z/</code></td>
+</tr>
+<tr>
+<td align="center">16th</td>
+<td align="left"><span lang="fr">le seize</span></td>
+<td align="left"><code>/lə sɛz/</code></td>
+</tr>
+<tr>
+<td align="center">17th</td>
+<td align="left"><span lang="fr">le dix-sept</span></td>
+<td align="left"><code>/lə dis.sɛt/</code></td>
+</tr>
+<tr>
+<td align="center">18th</td>
+<td align="left"><span lang="fr">le dix-huit</span></td>
+<td align="left"><code>/lə diz.ɥit/</code></td>
+</tr>
+<tr>
+<td align="center">19th</td>
+<td align="left"><span lang="fr">le dix-neuf</span></td>
+<td align="left"><code>/lə diz.nœf/</code></td>
+</tr>
+<tr>
+<td align="center">20th</td>
+<td align="left"><span lang="fr">le vingt</span></td>
+<td align="left"><code>/lə vɛ̃/</code></td>
+</tr>
+<tr>
+<td align="center">21st</td>
+<td align="left"><span lang="fr">le vingt et un</span></td>
+<td align="left"><code>/lə vɛ̃.t‿e.œ̃/</code></td>
+</tr>
+<tr>
+<td align="center">22nd</td>
+<td align="left"><span lang="fr">le vingt-deux</span></td>
+<td align="left"><code>/lə vɛ̃t.dø/</code></td>
+</tr>
+<tr>
+<td align="center">23rd</td>
+<td align="left"><span lang="fr">le vingt-trois</span></td>
+<td align="left"><code>/lə vɛ̃t.tʁwa/</code></td>
+</tr>
+<tr>
+<td align="center">24th</td>
+<td align="left"><span lang="fr">le vingt-quatre</span></td>
+<td align="left"><code>/lə vɛ̃t.katʁ/</code></td>
+</tr>
+<tr>
+<td align="center">25th</td>
+<td align="left"><span lang="fr">le vingt-cinq</span></td>
+<td align="left"><code>/lə vɛ̃t.sɛ̃k/</code></td>
+</tr>
+<tr>
+<td align="center">26th</td>
+<td align="left"><span lang="fr">le vingt-six</span></td>
+<td align="left"><code>/lə vɛ̃t.sis/</code></td>
+</tr>
+<tr>
+<td align="center">27th</td>
+<td align="left"><span lang="fr">le vingt-sept</span></td>
+<td align="left"><code>/lə vɛ̃t.sɛt/</code></td>
+</tr>
+<tr>
+<td align="center">28th</td>
+<td align="left"><span lang="fr">le vingt-huit</span></td>
+<td align="left"><code>/lə vɛ̃t.ɥit/</code></td>
+</tr>
+<tr>
+<td align="center">29th</td>
+<td align="left"><span lang="fr">le vingt-neuf</span></td>
+<td align="left"><code>/lə vɛ̃t.nœf/</code></td>
+</tr>
+<tr>
+<td align="center">30th</td>
+<td align="left"><span lang="fr">le trente</span></td>
+<td align="left"><code>/lə tʁɑ̃t/</code></td>
+</tr>
+<tr>
+<td align="center">31st</td>
+<td align="left"><span lang="fr">le trente et un</span></td>
+<td align="left"><code>/lə tʁɑ̃.t‿e.œ̃/</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-hours-24-hour-clock-00h--23h">3. Hours (24-Hour Clock: 00h – 23h)</h2>
+<p>French uses the 24-hour clock in daily schedules. Because <span lang="fr">heure</span> is feminine, <code>1</code> and <code>21</code> use <strong>une</strong> (<span lang="fr">une heure</span>, <span lang="fr">vingt et une heures</span>).</p>
+<table>
+<thead>
+<tr>
+<th align="center">Time</th>
+<th align="center">12h</th>
+<th align="left">French</th>
+<th align="left">Phonics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><strong>00:00</strong></td>
+<td align="center">12:00 AM</td>
+<td align="left"><span lang="fr">minuit</span> / <span lang="fr">zéro heure</span></td>
+<td align="left"><code>/mi.nɥi/</code> / <code>/ze.ʁo œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>01:00</strong></td>
+<td align="center">1:00 AM</td>
+<td align="left"><span lang="fr">une heure</span></td>
+<td align="left"><code>/y.n‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>02:00</strong></td>
+<td align="center">2:00 AM</td>
+<td align="left"><span lang="fr">deux heures</span></td>
+<td align="left"><code>/dø.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>03:00</strong></td>
+<td align="center">3:00 AM</td>
+<td align="left"><span lang="fr">trois heures</span></td>
+<td align="left"><code>/tʁwa.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>04:00</strong></td>
+<td align="center">4:00 AM</td>
+<td align="left"><span lang="fr">quatre heures</span></td>
+<td align="left"><code>/katʁ.œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>05:00</strong></td>
+<td align="center">5:00 AM</td>
+<td align="left"><span lang="fr">cinq heures</span></td>
+<td align="left"><code>/sɛ̃.k‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>06:00</strong></td>
+<td align="center">6:00 AM</td>
+<td align="left"><span lang="fr">six heures</span></td>
+<td align="left"><code>/si.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>07:00</strong></td>
+<td align="center">7:00 AM</td>
+<td align="left"><span lang="fr">sept heures</span></td>
+<td align="left"><code>/sɛ.t‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>08:00</strong></td>
+<td align="center">8:00 AM</td>
+<td align="left"><span lang="fr">huit heures</span></td>
+<td align="left"><code>/ɥi.t‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>09:00</strong></td>
+<td align="center">9:00 AM</td>
+<td align="left"><span lang="fr">neuf heures</span></td>
+<td align="left"><code>/nœ.v‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>10:00</strong></td>
+<td align="center">10:00 AM</td>
+<td align="left"><span lang="fr">dix heures</span></td>
+<td align="left"><code>/di.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>11:00</strong></td>
+<td align="center">11:00 AM</td>
+<td align="left"><span lang="fr">onze heures</span></td>
+<td align="left"><code>/ɔ̃.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>12:00</strong></td>
+<td align="center">12:00 PM</td>
+<td align="left"><span lang="fr">midi</span> / <span lang="fr">douze heures</span></td>
+<td align="left"><code>/mi.di/</code> / <code>/du.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>13:00</strong></td>
+<td align="center">1:00 PM</td>
+<td align="left"><span lang="fr">treize heures</span></td>
+<td align="left"><code>/tʁɛ.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>14:00</strong></td>
+<td align="center">2:00 PM</td>
+<td align="left"><span lang="fr">quatorze heures</span></td>
+<td align="left"><code>/ka.tɔʁ.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>15:00</strong></td>
+<td align="center">3:00 PM</td>
+<td align="left"><span lang="fr">quinze heures</span></td>
+<td align="left"><code>/kɛ̃.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>16:00</strong></td>
+<td align="center">4:00 PM</td>
+<td align="left"><span lang="fr">seize heures</span></td>
+<td align="left"><code>/sɛ.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>17:00</strong></td>
+<td align="center">5:00 PM</td>
+<td align="left"><span lang="fr">dix-sept heures</span></td>
+<td align="left"><code>/dis.sɛ.t‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>18:00</strong></td>
+<td align="center">6:00 PM</td>
+<td align="left"><span lang="fr">dix-huit heures</span></td>
+<td align="left"><code>/diz.ɥi.t‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>19:00</strong></td>
+<td align="center">7:00 PM</td>
+<td align="left"><span lang="fr">dix-neuf heures</span></td>
+<td align="left"><code>/diz.nœ.v‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>20:00</strong></td>
+<td align="center">8:00 PM</td>
+<td align="left"><span lang="fr">vingt heures</span></td>
+<td align="left"><code>/vɛ̃.t‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>21:00</strong></td>
+<td align="center">9:00 PM</td>
+<td align="left"><span lang="fr">vingt et une heures</span></td>
+<td align="left"><code>/vɛ̃.t‿e.y.n‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>22:00</strong></td>
+<td align="center">10:00 PM</td>
+<td align="left"><span lang="fr">vingt-deux heures</span></td>
+<td align="left"><code>/vɛ̃t.dø.z‿œʁ/</code></td>
+</tr>
+<tr>
+<td align="center"><strong>23:00</strong></td>
+<td align="center">11:00 PM</td>
+<td align="left"><span lang="fr">vingt-trois heures</span></td>
+<td align="left"><code>/vɛ̃t.tʁwa.z‿œʁ/</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="4-minutes-01--59">4. Minutes (01 – 59)</h2>
+<p>Minutes are spoken after the hour (e.g., <span lang="fr">quatorze heures trente</span> = 14:30). Because <span lang="fr">minute</span> is feminine, <code>1</code>, <code>21</code>, <code>31</code>, <code>41</code>, <code>51</code> use <strong>une</strong> in clock time.</p>
+<table>
+<thead>
+<tr>
+<th align="center">Min</th>
+<th align="left">French</th>
+<th align="center">Min</th>
+<th align="left">French</th>
+<th align="center">Min</th>
+<th align="left">French</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><strong>01</strong></td>
+<td align="left"><span lang="fr">une</span></td>
+<td align="center"><strong>21</strong></td>
+<td align="left"><span lang="fr">vingt et une</span></td>
+<td align="center"><strong>41</strong></td>
+<td align="left"><span lang="fr">quarante et une</span></td>
+</tr>
+<tr>
+<td align="center"><strong>02</strong></td>
+<td align="left"><span lang="fr">deux</span></td>
+<td align="center"><strong>22</strong></td>
+<td align="left"><span lang="fr">vingt-deux</span></td>
+<td align="center"><strong>42</strong></td>
+<td align="left"><span lang="fr">quarante-deux</span></td>
+</tr>
+<tr>
+<td align="center"><strong>03</strong></td>
+<td align="left"><span lang="fr">trois</span></td>
+<td align="center"><strong>23</strong></td>
+<td align="left"><span lang="fr">vingt-trois</span></td>
+<td align="center"><strong>43</strong></td>
+<td align="left"><span lang="fr">quarante-trois</span></td>
+</tr>
+<tr>
+<td align="center"><strong>04</strong></td>
+<td align="left"><span lang="fr">quatre</span></td>
+<td align="center"><strong>24</strong></td>
+<td align="left"><span lang="fr">vingt-quatre</span></td>
+<td align="center"><strong>44</strong></td>
+<td align="left"><span lang="fr">quarante-quatre</span></td>
+</tr>
+<tr>
+<td align="center"><strong>05</strong></td>
+<td align="left"><span lang="fr">cinq</span></td>
+<td align="center"><strong>25</strong></td>
+<td align="left"><span lang="fr">vingt-cinq</span></td>
+<td align="center"><strong>45</strong></td>
+<td align="left"><span lang="fr">quarante-cinq</span></td>
+</tr>
+<tr>
+<td align="center"><strong>06</strong></td>
+<td align="left"><span lang="fr">six</span></td>
+<td align="center"><strong>26</strong></td>
+<td align="left"><span lang="fr">vingt-six</span></td>
+<td align="center"><strong>46</strong></td>
+<td align="left"><span lang="fr">quarante-six</span></td>
+</tr>
+<tr>
+<td align="center"><strong>07</strong></td>
+<td align="left"><span lang="fr">sept</span></td>
+<td align="center"><strong>27</strong></td>
+<td align="left"><span lang="fr">vingt-sept</span></td>
+<td align="center"><strong>47</strong></td>
+<td align="left"><span lang="fr">quarante-sept</span></td>
+</tr>
+<tr>
+<td align="center"><strong>08</strong></td>
+<td align="left"><span lang="fr">huit</span></td>
+<td align="center"><strong>28</strong></td>
+<td align="left"><span lang="fr">vingt-huit</span></td>
+<td align="center"><strong>48</strong></td>
+<td align="left"><span lang="fr">quarante-huit</span></td>
+</tr>
+<tr>
+<td align="center"><strong>09</strong></td>
+<td align="left"><span lang="fr">neuf</span></td>
+<td align="center"><strong>29</strong></td>
+<td align="left"><span lang="fr">vingt-neuf</span></td>
+<td align="center"><strong>49</strong></td>
+<td align="left"><span lang="fr">quarante-neuf</span></td>
+</tr>
+<tr>
+<td align="center"><strong>10</strong></td>
+<td align="left"><span lang="fr">dix</span></td>
+<td align="center"><strong>30</strong></td>
+<td align="left"><span lang="fr">trente</span></td>
+<td align="center"><strong>50</strong></td>
+<td align="left"><span lang="fr">cinquante</span></td>
+</tr>
+<tr>
+<td align="center"><strong>11</strong></td>
+<td align="left"><span lang="fr">onze</span></td>
+<td align="center"><strong>31</strong></td>
+<td align="left"><span lang="fr">trente et une</span></td>
+<td align="center"><strong>51</strong></td>
+<td align="left"><span lang="fr">cinquante et une</span></td>
+</tr>
+<tr>
+<td align="center"><strong>12</strong></td>
+<td align="left"><span lang="fr">douze</span></td>
+<td align="center"><strong>32</strong></td>
+<td align="left"><span lang="fr">trente-deux</span></td>
+<td align="center"><strong>52</strong></td>
+<td align="left"><span lang="fr">cinquante-deux</span></td>
+</tr>
+<tr>
+<td align="center"><strong>13</strong></td>
+<td align="left"><span lang="fr">treize</span></td>
+<td align="center"><strong>33</strong></td>
+<td align="left"><span lang="fr">trente-trois</span></td>
+<td align="center"><strong>53</strong></td>
+<td align="left"><span lang="fr">cinquante-trois</span></td>
+</tr>
+<tr>
+<td align="center"><strong>14</strong></td>
+<td align="left"><span lang="fr">quatorze</span></td>
+<td align="center"><strong>34</strong></td>
+<td align="left"><span lang="fr">trente-quatre</span></td>
+<td align="center"><strong>54</strong></td>
+<td align="left"><span lang="fr">cinquante-quatre</span></td>
+</tr>
+<tr>
+<td align="center"><strong>15</strong></td>
+<td align="left"><span lang="fr">quinze</span></td>
+<td align="center"><strong>35</strong></td>
+<td align="left"><span lang="fr">trente-cinq</span></td>
+<td align="center"><strong>55</strong></td>
+<td align="left"><span lang="fr">cinquante-cinq</span></td>
+</tr>
+<tr>
+<td align="center"><strong>16</strong></td>
+<td align="left"><span lang="fr">seize</span></td>
+<td align="center"><strong>36</strong></td>
+<td align="left"><span lang="fr">trente-six</span></td>
+<td align="center"><strong>56</strong></td>
+<td align="left"><span lang="fr">cinquante-six</span></td>
+</tr>
+<tr>
+<td align="center"><strong>17</strong></td>
+<td align="left"><span lang="fr">dix-sept</span></td>
+<td align="center"><strong>37</strong></td>
+<td align="left"><span lang="fr">trente-sept</span></td>
+<td align="center"><strong>57</strong></td>
+<td align="left"><span lang="fr">cinquante-sept</span></td>
+</tr>
+<tr>
+<td align="center"><strong>18</strong></td>
+<td align="left"><span lang="fr">dix-huit</span></td>
+<td align="center"><strong>38</strong></td>
+<td align="left"><span lang="fr">trente-huit</span></td>
+<td align="center"><strong>58</strong></td>
+<td align="left"><span lang="fr">cinquante-huit</span></td>
+</tr>
+<tr>
+<td align="center"><strong>19</strong></td>
+<td align="left"><span lang="fr">dix-neuf</span></td>
+<td align="center"><strong>39</strong></td>
+<td align="left"><span lang="fr">trente-neuf</span></td>
+<td align="center"><strong>59</strong></td>
+<td align="left"><span lang="fr">cinquante-neuf</span></td>
+</tr>
+<tr>
+<td align="center"><strong>20</strong></td>
+<td align="left"><span lang="fr">vingt</span></td>
+<td align="center"><strong>40</strong></td>
+<td align="left"><span lang="fr">quarante</span></td>
+<td align="center"></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>  </article> </main> </div> <dialog id="site-search-modal" class="search-modal" aria-label="Search lessons"> <div class="search-modal__header"> <svg class="search-modal__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="search" id="site-search-input" class="search-modal__input" placeholder="Search this page or all lessons..." aria-label="Search this page or all lessons"> <button type="button" id="site-search-close" class="icon-btn" aria-label="Close search">
+✕
+</button> </div> <div id="site-search-results" class="search-modal__results"></div> </dialog> <script>(function(){const baseUrl = "/french_lesson";
+
+      window.__FRENCH_LESSON_BASE__ = baseUrl;
+    })();</script> <script type="module" src="/french_lesson/_astro/LessonLayout.astro_astro_type_script_index_0_lang.WFJnjKwh.js"></script> </body> </html>

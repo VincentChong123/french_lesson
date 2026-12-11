@@ -10,6 +10,10 @@
   },
   "observability": {
     "enabled": true
+  },
+  // Non-secret runtime config (set GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET via `wrangler secret put`)
+  "vars": {
+    "AUTH_ORIGIN": "https://french.vincentchong.dev"
   }
   // Uncomment after creating your D1 database with `npx wrangler d1 create french_lesson_db`:
   // "d1_databases": [

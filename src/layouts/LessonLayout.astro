@@ -4,6 +4,7 @@ import '../styles/french-tts.css';
 import '../styles/collapsible.css';
 import '../styles/flashcard.css';
 import { getCollection } from 'astro:content';
+import AuthButton from '../islands/AuthButton';
 import FlashcardDeck from '../islands/FlashcardDeck';
 import type { Flashcard } from '../lib/extractCards';
 
@@ -168,6 +169,7 @@ const csvHref = lessonId ? `${base}/anki/${lessonId}.csv` : null;
                 ⬇ Download Anki CSV ({cards.length})
               </a>
             )}
+            <AuthButton client:load baseUrl={base} />
           </div>
         </header>
 

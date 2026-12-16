@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { env as cfEnv } from 'cloudflare:workers';
 import { getSessionUser } from '../../lib/auth';
 
 export const prerender = false;
@@ -13,9 +14,8 @@ interface D1Database {
   prepare(query: string): D1PreparedStatement;
 }
 
-function getDb(locals: App.Locals): D1Database | null {
-  const runtime = (locals as unknown as { runtime?: { env?: { DB?: D1Database } } }).runtime;
-  return runtime?.env?.DB ?? null;
+function getDb(): D1Database | null {
+  return (cfEnv?.DB as D1Database | undefined) ?? null;
 }
 
 export const GET: APIRoute = async ({ request, url, locals }) => {
@@ -30,7 +30,7 @@ export const GET: APIRoute = async ({ request, url, locals }) => {
     });
   }
 
-  const db = getDb(locals);
+  const db = getDb();
   if (!db) {
     return new Response(JSON.stringify({ progress: {}, synced: false }), {
       status: 200,
@@ -77,7 +77,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     });
   }
 
-  const db = getDb(locals);
+  const db = getDb();
   if (!db) {
     return new Response(JSON.stringify({ ok: true, synced: false }), {
       status: 200,

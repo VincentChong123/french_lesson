@@ -15,10 +15,6 @@ interface CloudflareRuntimeEnv {
   AUTH_ORIGIN?: string;
 }
 
-declare namespace App {
-  interface Locals {
-    runtime?: {
-      env?: CloudflareRuntimeEnv;
-    };
-  }
+declare module 'cloudflare:workers' {
+  export const env: CloudflareRuntimeEnv;
 }

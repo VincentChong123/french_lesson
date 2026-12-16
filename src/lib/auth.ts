@@ -1,3 +1,5 @@
+import { env as cfEnv } from 'cloudflare:workers';
+
 export const SESSION_COOKIE = 'fl_session';
 export const OAUTH_STATE_COOKIE = 'fl_oauth_state';
 const SESSION_TTL_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
@@ -108,14 +110,25 @@ export async function createPkcePair(): Promise<{ codeVerifier: string; codeChal
   return { codeVerifier, codeChallenge };
 }
 
-export function getAuthEnv(locals: App.Locals): AuthEnv | null {
-  const runtimeEnv = locals.runtime?.env;
+function readEnvString(key: 'GOOGLE_CLIENT_ID' | 'GOOGLE_CLIENT_SECRET' | 'SESSION_SECRET' | 'AUTH_ORIGIN'): string {
+  const runtimeVal = cfEnv?.[key];
+  if (typeof runtimeVal === 'string' && runtimeVal) {
+    return runtimeVal;
+  }
   const procEnv = typeof process !== 'undefined' ? process.env : undefined;
+  return procEnv?.[key] || '';
+}
 
-  const googleClientId = runtimeEnv?.GOOGLE_CLIENT_ID || procEnv?.GOOGLE_CLIENT_ID || '';
-  const googleClientSecret = runtimeEnv?.GOOGLE_CLIENT_SECRET || procEnv?.GOOGLE_CLIENT_SECRET || '';
-  const sessionSecret = runtimeEnv?.SESSION_SECRET || procEnv?.SESSION_SECRET || '';
-  const authOrigin = runtimeEnv?.AUTH_ORIGIN || procEnv?.AUTH_ORIGIN;
+export function getAuthOrigin(_locals?: App.Locals): string | undefined {
+  const val = readEnvString('AUTH_ORIGIN');
+  return val || undefined;
+}
+
+export function getAuthEnv(_locals?: App.Locals): AuthEnv | null {
+  const googleClientId = readEnvString('GOOGLE_CLIENT_ID');
+  const googleClientSecret = readEnvString('GOOGLE_CLIENT_SECRET');
+  const sessionSecret = readEnvString('SESSION_SECRET');
+  const authOrigin = getAuthOrigin();
 
   if (!googleClientId || !googleClientSecret || !sessionSecret) {
     return null;
@@ -177,10 +190,8 @@ export function serializeCookie(
   return parts.join('; ');
 }
 
-export async function getSessionUser(request: Request, locals: App.Locals): Promise<SessionUser | null> {
-  const runtimeEnv = locals.runtime?.env;
-  const procEnv = typeof process !== 'undefined' ? process.env : undefined;
-  const sessionSecret = runtimeEnv?.SESSION_SECRET || procEnv?.SESSION_SECRET || '';
+export async function getSessionUser(request: Request, _locals?: App.Locals): Promise<SessionUser | null> {
+  const sessionSecret = readEnvString('SESSION_SECRET');
   if (!sessionSecret) return null;
 
   const cookies = parseCookies(request);

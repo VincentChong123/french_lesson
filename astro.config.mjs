@@ -7,6 +7,7 @@ export default defineConfig({
   site: process.env.ASTRO_SITE || 'https://french.vincentchong.dev',
   base: process.env.ASTRO_BASE || '/',
   output: 'static',
+  session: false,
   server: {
     host: '127.0.0.1',
   },
@@ -17,9 +18,6 @@ export default defineConfig({
   },
   adapter: cloudflare({
     imageService: 'compile',
-    platformProxy: {
-      enabled: true,
-    },
   }),
   integrations: [mdx(), preact()],
 });

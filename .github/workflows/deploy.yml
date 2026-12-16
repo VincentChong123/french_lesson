@@ -9,6 +9,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      CF_SEND_TELEMETRY: "false"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -23,10 +25,10 @@ jobs:
         run: npm ci
 
       - name: Build
-        run: npm run build
+        run: npx cf build
 
       - name: Deploy with cf CLI
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx cf deploy ./dist --force
+        run: npx cf deploy --prebuilt --force

@@ -1,10 +1,10 @@
 import type { APIRoute } from 'astro';
-import { SESSION_COOKIE, getCallbackOrigin, serializeCookie } from '../../../lib/auth';
+import { SESSION_COOKIE, getAuthOrigin, getCallbackOrigin, serializeCookie } from '../../../lib/auth';
 
 export const prerender = false;
 
 function buildClearCookie(url: URL, locals: App.Locals): string {
-  const origin = getCallbackOrigin(url, locals.runtime?.env?.AUTH_ORIGIN);
+  const origin = getCallbackOrigin(url, getAuthOrigin(locals));
   return serializeCookie(SESSION_COOKIE, '', {
     maxAge: 0,
     secure: origin.startsWith('https://'),

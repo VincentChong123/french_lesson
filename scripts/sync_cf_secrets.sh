@@ -8,5 +8,9 @@ if [[ ! -f .dev.vars ]]; then
   exit 1
 fi
 
+if [[ ! -f .cloudflare/output/v1/config.json ]]; then
+  npx cf build
+fi
+
 echo "Syncing secrets from .dev.vars to Cloudflare Worker..."
-npx wrangler secret bulk .dev.vars "$@"
+npx cf deploy --prebuilt --secrets-file .dev.vars --force "$@"
